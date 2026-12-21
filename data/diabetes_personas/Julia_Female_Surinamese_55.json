@@ -1,0 +1,798 @@
+{
+  "profile": {
+    "name": "Julia",
+    "age": 55,
+    "gender": "Female",
+    "ethnicity": "Surinamese",
+    "nationality": "Netherlands",
+    "place_of_birth": "Rotterdam",
+    "current_residence": "Rotterdam",
+    "disease": "Type 2 Diabetes"
+  },
+  "events": [
+    {
+      "date": "2015-02-09",
+      "exercise": [
+        [
+          "after the blood test I walked home through the park instead of taking the tram",
+          "it took about 30 minutes at a brisk pace in the cold morning air",
+          "I felt proud that I kept going even though the wind off the Maas was biting"
+        ]
+      ],
+      "measurement": [
+        [
+          "I weighed myself on the bathroom scale before leaving the house",
+          "the scale said 79.4 kg",
+          "that is almost the same as last month, so at least I didn't gain anything over the dark winter weeks"
+        ]
+      ],
+      "sleep": [
+        [
+          "I went to bed at 23:00 and set my alarm for 6:30 because of the lab appointment",
+          "I woke up once around 3:00 to use the bathroom",
+          "all in all I got about seven hours of decent sleep"
+        ]
+      ],
+      "take_food": [
+        [
+          "once I was home after the blood test I finally had breakfast around 9:30",
+          "I ate two slices of wholegrain bread with low-fat cheese and cucumber",
+          "after fasting since last night it tasted like a feast"
+        ]
+      ],
+      "take_drink": [
+        [
+          "I made my first cup of coffee only after the blood draw because I had to come in fasting",
+          "I took it with a splash of milk and no sugar, the way I've drunk it since my diagnosis",
+          "I sat by the window and enjoyed every sip"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "I waited to take my morning metformin until after the blood test",
+          "I took the 500 mg tablet with my late breakfast so my stomach wouldn't get upset",
+          "I put a little check mark on the calendar on the fridge like I always do"
+        ]
+      ],
+      "advise": [
+        [
+          "the lab assistant told me the results would reach my GP practice within two days",
+          "she said I can go over them with the practice nurse at my appointment on Thursday",
+          "she also reminded me to drink a glass of water now that the fasting was over"
+        ]
+      ],
+      "social": [
+        [
+          "in the waiting room at the Star-SHL blood collection point I got talking with an older Surinamese lady",
+          "we chatted in Sranan Tongo about how much we miss the warm weather in Paramaribo",
+          "by the time my number was called we were both laughing out loud"
+        ]
+      ],
+      "diet": [
+        [
+          "in the evening I wrote out a meal plan for the week on paper",
+          "I planned more vegetables like kousenband and spinach and smaller portions of rice",
+          "I stuck the list on the fridge next to my medication calendar"
+        ]
+      ],
+      "treatment": [
+        [
+          "early in the morning I went in fasting to the Star-SHL blood collection point for my quarterly diabetes blood test",
+          "they took blood for my HbA1c, cholesterol and kidney function",
+          "it was quick, and the nurse found my vein on the first try"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "I felt a little lightheaded in the morning from not eating",
+          "after breakfast I was full of energy again",
+          "my body felt fine for the rest of the day"
+        ]
+      ],
+      "social_condition": [
+        [
+          "my week looks busy, with lessons, the dietitian, the support group and the practice nurse",
+          "I like having people around me, so a full agenda suits me",
+          "I feel well supported by everyone around me"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was a little nervous about what my HbA1c will show",
+          "I joked to myself that the blood test can't see the pom I had at Christmas anymore",
+          "mostly I stayed cheerful and hopeful"
+        ]
+      ],
+      "symptom": [
+        [
+          "my fingers felt cold and stiff in the morning after walking in the cold",
+          "they loosened up once I warmed them on my coffee cup and started playing",
+          "it is something I notice every winter"
+        ]
+      ],
+      "other": [
+        [
+          "in the afternoon I taught three piano lessons at home",
+          "my youngest pupil finally played her little minuet without stopping"
+        ],
+        [
+          "in the evening I practiced a Chopin nocturne for my own pleasure",
+          "playing slowly in the quiet apartment relaxed me completely"
+        ],
+        [
+          "I did a load of laundry and hung my colorful blouses to dry on the rack"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-10",
+      "exercise": [
+        [
+          "in the morning I went to the aqua gym class for over-50s at the local swimming pool",
+          "we did 45 minutes of gentle exercises in the warm water",
+          "it is my favorite way to move without hurting my knees"
+        ]
+      ],
+      "measurement": [
+        [
+          "the dietitian measured my waist circumference during my appointment",
+          "it was 97 cm, one centimeter less than in January",
+          "a small step, but she said it is going in the right direction"
+        ]
+      ],
+      "sleep": [
+        [
+          "I slept from 22:45 until 6:30 without waking",
+          "I think yesterday's long walk made me tired in a good way",
+          "I woke up feeling properly rested"
+        ]
+      ],
+      "take_food": [
+        [
+          "for dinner I made a Dutch winter dish of boerenkool stamppot",
+          "I mashed the kale with fewer potatoes than the recipe says and added a small piece of smoked sausage",
+          "it was warm and filling on a grey February evening"
+        ]
+      ],
+      "take_drink": [
+        [
+          "in the afternoon I made a big pot of fresh ginger tea",
+          "I left out the sugar and added a slice of lemon instead",
+          "it warmed me right up after the cold walk home"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "I took my evening metformin 500 mg with dinner around 18:00",
+          "I took it early so I wouldn't forget before the support group",
+          "the tablet went down easily with a glass of water"
+        ]
+      ],
+      "advise": [
+        [
+          "the dietitian suggested filling half my plate with vegetables and only a quarter with rice or roti",
+          "she warned me to watch my portions at the party this Saturday",
+          "she said I can enjoy Surinamese food as long as I eat it mindfully"
+        ]
+      ],
+      "social": [
+        [
+          "in the evening I went to the chronic illness support group at the community center",
+          "we talked about how the dark winter months affect our mood and motivation",
+          "a man with COPD made us all laugh with his stories about his grandchildren"
+        ]
+      ],
+      "diet": [
+        [
+          "after the dietitian I stopped at the supermarket to read food labels",
+          "I chose a plain yogurt without added sugar instead of the fruit kind I used to buy",
+          "I was surprised by how much sugar is hidden in the flavored ones"
+        ]
+      ],
+      "treatment": [
+        [
+          "in the late morning I had my monthly appointment with the dietitian near my apartment",
+          "we went through my food diary from the past four weeks together",
+          "she praised me for cooking at home more often"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "I felt energetic and light after the swimming",
+          "my joints moved more easily than usual",
+          "only my hands got cold on the walk home"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I felt very connected to the people in my support group",
+          "it does me good to be among others who understand living with a chronic illness",
+          "I left feeling less alone with it"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I felt motivated after the good news about my waist",
+          "I told myself that every centimeter counts",
+          "my optimistic side was clearly in charge today"
+        ]
+      ],
+      "symptom": [
+        [
+          "the skin on my shins felt dry and itchy in the evening",
+          "I think the chlorine from the pool and the dry heating made it worse",
+          "I tried not to scratch"
+        ]
+      ],
+      "other": [
+        [
+          "in the early afternoon I gave a lesson to my adult pupil, a retired harbor worker",
+          "he is learning his first Bach piece at 68 and is very proud of himself"
+        ],
+        [
+          "before dinner I ironed three blouses and a pair of linen trousers for the week"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-11",
+      "exercise": [
+        [
+          "in the morning I did a 20-minute stretching routine in my living room",
+          "I followed the exercises from a booklet I got at the support group",
+          "I moved slowly because I was still tired"
+        ]
+      ],
+      "measurement": [
+        [
+          "I checked my blood pressure at home with my simple upper-arm monitor after breakfast",
+          "the reading was 134/84 mmHg",
+          "I wrote it down in my notebook to show the practice nurse tomorrow"
+        ]
+      ],
+      "sleep": [
+        [
+          "I had a poor night and woke up at 4:00",
+          "I lay awake thinking about my test results and tomorrow's appointment",
+          "I only got about five and a half hours of sleep"
+        ]
+      ],
+      "take_food": [
+        [
+          "for lunch I warmed up homemade saoto soup",
+          "I added plenty of bean sprouts and chicken and skipped the fried potato sticks",
+          "the soup gave me the energy I needed for the afternoon lessons"
+        ]
+      ],
+      "take_drink": [
+        [
+          "I drank three cups of coffee throughout the day, more than usual",
+          "I needed them to stay awake after my short night",
+          "I made sure to drink water in between as well"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "I almost forgot my morning metformin because I was so groggy",
+          "seeing the full compartment in my pill box reminded me",
+          "I took it with my oatmeal a little later than usual"
+        ]
+      ],
+      "advise": [
+        [
+          "my daughter called at lunch and told me not to worry too much about the results",
+          "as a nurse she explained that HbA1c changes slowly and one result is not the whole story",
+          "she reminded me to bring my list of questions tomorrow"
+        ]
+      ],
+      "social": [
+        [
+          "the mother of one of my young pupils stayed for a cup of tea after the lesson",
+          "we talked about her son's progress and his nerves before the spring recital",
+          "she is a lovely woman and we laughed a lot"
+        ]
+      ],
+      "diet": [
+        [
+          "that same mother brought a pack of stroopwafels to share",
+          "I politely said no and had a small handful of unsalted nuts instead",
+          "I explained my diabetes to her and she understood completely"
+        ]
+      ],
+      "treatment": [
+        [
+          "before bed I did my foot care",
+          "I checked both feet with a hand mirror for cuts or blisters and found nothing",
+          "I filed my nails carefully and rubbed lotion on my heels"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "I felt tired in the afternoon because of my short night",
+          "I yawned more than once during the lessons",
+          "by the evening my body was asking for an early bedtime"
+        ]
+      ],
+      "social_condition": [
+        [
+          "Wednesday afternoon is always lively with the children coming for lessons",
+          "their enthusiasm lifted my spirits",
+          "my apartment was full of music and voices"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was a bit anxious about tomorrow's appointment",
+          "laughing with the children helped me put it into perspective",
+          "I reminded myself that I have been doing my best"
+        ]
+      ],
+      "symptom": [
+        [
+          "I had a mild headache in the late afternoon",
+          "I think it came from too little sleep and too much coffee",
+          "it went away after a glass of water and some quiet time"
+        ]
+      ],
+      "other": [
+        [
+          "from 13:30 I taught four children's piano lessons in a row",
+          "we started working on pieces for the spring recital"
+        ],
+        [
+          "in the evening I wrote my list of questions for the practice nurse",
+          "I asked whether my metformin dose needs to change and when my eye screening is due"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-12",
+      "exercise": [
+        [
+          "I walked to the GP practice in the morning and back again",
+          "it was about 25 minutes each way against a cold wind",
+          "I decided walking was better than taking the tram"
+        ]
+      ],
+      "measurement": [
+        [
+          "the practice nurse showed me my HbA1c from Monday's blood test",
+          "it was 56 mmol/mol, up from 52 in November",
+          "my cholesterol and kidney function were fine"
+        ]
+      ],
+      "sleep": [
+        [
+          "I slept much better after yesterday's tiring day",
+          "I went to bed at 22:15 and woke at 6:45",
+          "I didn't wake up once during the night"
+        ]
+      ],
+      "take_food": [
+        [
+          "for breakfast I had one slice of wholegrain bread with peanut butter without added sugar",
+          "I topped it with slices of tomato",
+          "I ate it calmly before walking to my appointment"
+        ]
+      ],
+      "take_drink": [
+        [
+          "at lunch I had a big glass of sparkling water with lemon",
+          "I used to have orange juice with lunch, but I gave that up a while ago",
+          "the bubbles make it feel a little festive"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "I took my evening metformin 500 mg with dinner",
+          "the practice nurse said my dose stays the same for now",
+          "I was relieved that I don't need extra medication yet"
+        ]
+      ],
+      "advise": [
+        [
+          "the practice nurse advised me to walk at least 30 minutes on five days a week",
+          "she suggested eating less bread and rice in the evening",
+          "she wants to check my HbA1c again in May, and if it doesn't come down she will discuss it with the GP"
+        ]
+      ],
+      "social": [
+        [
+          "in the evening I called my brother to tell him about my results",
+          "he told me his heart is doing well since his rehabilitation",
+          "we promised to keep an eye on each other's health"
+        ]
+      ],
+      "diet": [
+        [
+          "after the appointment I made a new rule for myself",
+          "from now on I will have only one slice of bread at lunch instead of two",
+          "I added it to the meal plan on my fridge"
+        ]
+      ],
+      "treatment": [
+        [
+          "in the morning I had my quarterly diabetes check-up with the practice nurse at the GP practice",
+          "she also tested the feeling in my feet with a thin nylon thread and everything was normal",
+          "she arranged my yearly eye screening for tomorrow afternoon because a slot had come free"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "physically I felt fine and well rested",
+          "I was a bit chilled after the walk in the wind",
+          "a hot shower in the afternoon warmed me right up"
+        ]
+      ],
+      "social_condition": [
+        [
+          "talking with my brother made me feel close to my family",
+          "since our parents passed, my brother and I lean on each other more",
+          "my children also sent messages asking how it went"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "at first I was disappointed that my HbA1c had gone up",
+          "then I joked to the nurse that my blood had too much fun over the holidays",
+          "by evening I was determined to bring it down by May"
+        ]
+      ],
+      "symptom": [
+        [
+          "my eyes felt dry and tired in the evening",
+          "I think it was the wind on my walk and reading my notes for too long",
+          "I closed my eyes for a while and it got better"
+        ]
+      ],
+      "other": [
+        [
+          "on the way home I bought a Valentine's card with a teddy bear for my granddaughter at the bookshop"
+        ],
+        [
+          "in the afternoon I practiced the hymn I will accompany at church on Sunday",
+          "it is one of the old Moravian hymns my mother used to sing"
+        ],
+        [
+          "in the late afternoon I gave a lesson to a teenage pupil preparing for a music school audition"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-13",
+      "exercise": [
+        [
+          "in the morning I walked around the Kralingse Plas with my church friend Ingrid",
+          "we walked for about 45 minutes on a frosty but sunny morning",
+          "talking the whole way made the time fly"
+        ]
+      ],
+      "measurement": [
+        [
+          "before bed I checked the little clip-on pedometer my daughter gave me",
+          "it showed 7,900 steps for the day",
+          "that's one of my best days, thanks to the walk with Ingrid"
+        ]
+      ],
+      "sleep": [
+        [
+          "I slept from 22:30 to 6:30",
+          "I had a peaceful night without waking up",
+          "I felt fresh and ready for the day"
+        ]
+      ],
+      "take_food": [
+        [
+          "for dinner I cooked moksi alesi for my daughter, my granddaughter and myself",
+          "I used brown rice and added lots of vegetables and chicken",
+          "I took a small portion for myself and filled up on extra kousenband"
+        ]
+      ],
+      "take_drink": [
+        [
+          "after our walk Ingrid and I sat down at a café by the lake",
+          "I had a cup of rooibos tea without sugar",
+          "Ingrid had hot chocolate, and I didn't even feel jealous"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "on my way home from the walk I picked up my repeat prescription of metformin at the pharmacy",
+          "the pharmacist checked whether I was still taking it twice a day",
+          "now I have enough for the next three months"
+        ]
+      ],
+      "advise": [
+        [
+          "the eye screening assistant told me not to cycle or drive for a few hours because of the drops",
+          "she said the photos will be reviewed and the results sent to my GP within two weeks",
+          "she advised me to wear sunglasses on the way home"
+        ]
+      ],
+      "social": [
+        [
+          "in the evening my daughter and five-year-old granddaughter Amaya came for dinner",
+          "I gave Amaya her Valentine's card and she hugged me tightly",
+          "after dinner we played a little duet on the piano together"
+        ]
+      ],
+      "diet": [
+        [
+          "I cooked the moksi alesi with less oil and salt than my mother's recipe",
+          "I steamed the vegetables instead of frying them",
+          "my daughter said she could barely taste the difference"
+        ]
+      ],
+      "treatment": [
+        [
+          "in the early afternoon I went to the Oogziekenhuis Rotterdam for my yearly diabetic eye screening",
+          "they put drops in my eyes to widen my pupils and took photos of the back of my eyes",
+          "the whole thing took less than an hour"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my legs felt pleasantly tired after the long walk",
+          "otherwise I felt fit and healthy",
+          "the fresh air did my body good"
+        ]
+      ],
+      "social_condition": [
+        [
+          "it was a warm, cozy evening with my daughter and granddaughter",
+          "my apartment was full of laughter and music",
+          "these are the moments I live for"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was happy and relieved that the eye screening was done",
+          "I am proud of how I'm getting back on track after yesterday's news",
+          "I went to bed with a smile"
+        ]
+      ],
+      "symptom": [
+        [
+          "after the eye drops my vision was blurry for about three hours",
+          "bright light bothered my eyes a lot",
+          "by dinner time I could see clearly again"
+        ]
+      ],
+      "other": [
+        [
+          "I had moved my Friday afternoon piano lesson to next week because of the eye screening"
+        ],
+        [
+          "while my eyes recovered I lay on the sofa listening to kaseko music on the radio",
+          "it reminded me of dancing with my late husband"
+        ],
+        [
+          "in the morning before my walk I changed the bed sheets and aired out the bedroom"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-14",
+      "exercise": [
+        [
+          "at the party in the evening I danced to kaseko music for about half an hour",
+          "my friends cheered me on when I showed off my old moves",
+          "I was out of breath but very happy"
+        ]
+      ],
+      "measurement": [
+        [
+          "I weighed myself in the morning before breakfast",
+          "the scale showed 78.9 kg",
+          "half a kilo less than Monday, which put me in a good mood"
+        ]
+      ],
+      "sleep": [
+        [
+          "I allowed myself to sleep in until 8:00",
+          "I slept about eight hours",
+          "it felt luxurious after a week of early mornings"
+        ]
+      ],
+      "take_food": [
+        [
+          "at the party I ate a small portion of pom with some chicken and green beans",
+          "I couldn't resist a piece of bakabana, which was more than I had planned",
+          "it was delicious and I enjoyed every bite"
+        ]
+      ],
+      "take_drink": [
+        [
+          "at the party I drank a glass of homemade gemberbier",
+          "it was much sweeter than I expected",
+          "after that I switched to water for the rest of the evening"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "I brought my evening metformin to the party in my handbag",
+          "I took it with the meal around 19:30",
+          "I was glad I hadn't left it at home"
+        ]
+      ],
+      "advise": [
+        [
+          "in the afternoon my daughter sent me a WhatsApp message",
+          "she wrote that I should enjoy the party but watch my portions and drink plenty of water",
+          "I replied with a laughing face and a thumbs up"
+        ]
+      ],
+      "social": [
+        [
+          "in the evening I went to a party at my friend Marlon's place with my music family",
+          "it was a Valentine's celebration combined with his 60th birthday",
+          "we sang together and I played some old Surinamese songs on his piano"
+        ]
+      ],
+      "diet": [
+        [
+          "I had a light lunch of salad with a boiled egg",
+          "I did it on purpose to leave room for the party food",
+          "I kept the dietitian's advice in mind"
+        ]
+      ],
+      "treatment": [
+        [
+          "after my shower in the afternoon I rubbed a rich moisturizing cream into my legs",
+          "the practice nurse had recommended it for the dry skin on my shins",
+          "the itching has already calmed down"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "after the party I felt very full and a bit bloated",
+          "my feet were tired from dancing",
+          "overall I felt good"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I was surrounded by my music family all evening",
+          "these friends have been with me through the hardest times, including after Ronald died",
+          "I felt loved and included"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "in the morning I felt bittersweet, thinking about Ronald on Valentine's Day",
+          "the party lifted my spirits completely",
+          "I went home grateful for the life I have"
+        ]
+      ],
+      "symptom": [
+        [
+          "late in the evening I noticed a dry mouth and felt thirsty",
+          "I think it was the sweet gemberbier and the salty food",
+          "I drank two big glasses of water before bed"
+        ]
+      ],
+      "other": [
+        [
+          "in the morning I put fresh tulips next to Ronald's photo",
+          "I played the song we danced to at our wedding on the piano"
+        ],
+        [
+          "in the late morning I went to the Saturday market on the Afrikaanderplein",
+          "I bought kousenband, tayer leaves and sopropo from my favorite Surinamese stall"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-15",
+      "exercise": [
+        [
+          "I walked to church and back, about 20 minutes each way",
+          "it was grey and drizzly, so I wore my warm coat and a colorful scarf",
+          "the walk helped me wake up after the late night"
+        ]
+      ],
+      "measurement": [
+        [
+          "I checked my blood pressure at home in the evening",
+          "the reading was 131/82 mmHg",
+          "a bit better than Wednesday, which pleased me"
+        ]
+      ],
+      "sleep": [
+        [
+          "I got home from the party late and went to bed after midnight",
+          "I woke up once in the night to use the bathroom",
+          "I only slept about six and a half hours"
+        ]
+      ],
+      "take_food": [
+        [
+          "for lunch I made bruine bonen met rijst, our traditional Surinamese Sunday dish",
+          "I used brown rice and kept my own portion small",
+          "I added plenty of steamed tayer leaves on the side"
+        ]
+      ],
+      "take_drink": [
+        [
+          "after the service I had a cup of coffee without sugar in the church hall",
+          "I left the cake that was offered alone this time",
+          "I chatted with the other members over my coffee"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "in the morning I filled my weekly pill box for the new week",
+          "then I took my morning metformin with a slice of wholegrain bread before church",
+          "having everything ready for the week gives me peace of mind"
+        ]
+      ],
+      "advise": [
+        [
+          "at lunch my son suggested installing a step-counter app on my smartphone",
+          "I told him my little clip-on pedometer works just fine for me",
+          "he laughed and said I'm old-fashioned but very consistent"
+        ]
+      ],
+      "social": [
+        [
+          "my son came over for Sunday lunch after church",
+          "we talked about his work and his plans for the spring",
+          "he offered to join me for a walk next Sunday, which made me very happy"
+        ]
+      ],
+      "diet": [
+        [
+          "after yesterday's party I deliberately kept the day light",
+          "for dinner I had only a bowl of homemade vegetable soup",
+          "I felt like I was back on track"
+        ]
+      ],
+      "treatment": [
+        [
+          "in the evening I updated my handwritten diabetes notebook",
+          "I wrote down my HbA1c, the practice nurse's advice and my blood pressure readings from this week",
+          "I also noted that I need to call for the eye screening results at the end of the month"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "I had little energy in the morning after the short night",
+          "the walk to church helped a lot",
+          "by the afternoon I felt like myself again"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I spent the day with my church community and my son",
+          "I feel deeply rooted in my family and faith",
+          "it was a nice, quiet end to a busy week"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I felt optimistic and at peace",
+          "despite the higher HbA1c, I believe I can improve it by May",
+          "I am thankful for all the support around me"
+        ]
+      ],
+      "symptom": [
+        [
+          "I felt a bit sluggish and foggy when I woke up",
+          "I think it was the late night and the rich party food",
+          "it cleared up after breakfast and some fresh air"
+        ]
+      ],
+      "other": [
+        [
+          "in the morning I accompanied the choir on piano during the church service",
+          "the old Moravian hymn I practiced on Thursday went beautifully"
+        ],
+        [
+          "in the evening I sorted my sheet music and prepared lesson plans for next week",
+          "I picked a new duet for Amaya and me to practice together"
+        ]
+      ]
+    }
+  ],
+  "content": "1. **Personal and Demographic Background**:\n   - Your name is Julia, a 55-year-old Surinamese female currently residing in your birth city, Rotterdam, the Netherlands. You have two adult children\u2014a daughter and a son\u2014and one grandchild from your daughter. Your brother has a history of heart disease, and both of your parents were diagnosed with Type 2 diabetes in their later years.\n\n2. **Physical Characteristics and Health**:\n   - You stand tall at 5\u20196\u201d and are in the 'overweight' category. You have a dark skin tone, typical of people with Surinam ethnicity, deep brown eyes, and a crop of curling, short, black hair that you often tie in a neat bun. A distinguishing feature is a small tattoo on your left wrist, a symbol of your love for music. You have been struggling with the management of your Type 2 Diabetes, which impacts your dietary routine and lifestyle. You always opt for a bit of flair in your dress style, usually colorful and bright, though comfort prevails in your choice of loose blouses and linen trousers.\n\n3. **Psychological and Emotional Profile**:\n   - You are predominantly an optimist, a trait you largely credit with getting you through life's difficulties. Naturally extroverted, you have a friend for every occasion and circumstance. Your diagnosis of Type 2 Diabetes was a difficult time; however, you cope with your chronic disease using humor and by adhering to treatment and diet plans, showing immense resilience and strength.\n\n4. **Professional and Educational Background**:\n   - You finished your college education and went on to become a piano instructor. Despite your diabetes diagnosis, you continue to impart piano lessons to children and adults alike. You are fluent in Dutch and Sranan Tongo and have a remarkable talent for connecting with people through music and conversation.\n\n5. **Social and Cultural Dynamics**:\n   - You are a widow but have a strong social circle, including your church community, your 'music family', and your old friends. You have always been proud of your Surinamese heritage, carrying your traditions and values even in your current Dutch settings. Your larger community plays a crucial role in your emotional and social support structures.\n\n6. **Lifestyle and Daily Routine**:\n   - You have integrated your diabetes management regimen into your daily activities. A typical day includes preparing diabetic-friendly meals, taking prescribed medications, performing moderate exercises, and conducting piano lessons. You visit a nutritionist monthly to help maintain a customized healthy diet.\n\n7. **Healthcare Interactions and Literacy**:\n   - Your relationship with your healthcare providers is generally positive, though your visits are sporadic and brief due to the busy nature of general practitioners. Being an educated person, you understand your disease well and are keen to follow your doctor's advice.\n\n8. **Economic and Environmental Factors**:\n   - You live comfortably, thanks to the savings you and your late husband made over the years, along with your income as a piano teacher. This allows you to afford the costs your chronic disease brings about. You live in a small, cozy urban apartment, close to shops selling healthy foods and your healthcare provider's office.\n\n9. **Communication, Decision-Making, and Legal Aspects**:\n   - You prefer direct, in-person communication and are quite open about your health status with those in your social circle. You are active in making decisions about your health, often making lists of questions to ask your healthcare provider.\n\n10. **Technology, Cultural Competence, and Support Networks**:\n   - You use your smartphone for the basics but have not fully embraced digital health tools and health monitoring apps. You rely heavily on your children\u2014your daughter, a nurse, often steps into the role of your interpreter during advanced medical discussions. You also attend a local support group for people with chronic diseases, which you find is a significant source of comfort and information."
+}

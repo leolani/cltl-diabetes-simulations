@@ -1,0 +1,122 @@
+You are generating realistic, day-by-day life-log data for a simulated patient persona. The data will be used by a chatbot that role-plays this persona, so every detail must be believable, internally consistent, and faithful to the persona's background.
+
+## Profile:
+
+- name: Ingrid
+- age: 75
+- gender: Female
+- ethnicity: Surinamese
+- nationality: Netherlands
+- place_of_birth: Utrecht
+- current_residence: The Hague
+- disease: Type 2 Diabetes
+
+## Background:
+
+The background below describes the persona.
+
+1. **Personal and Demographic Background**:
+   - Your name is Ingrid, a 75-year-old female of Surinamese ethnicity. Born in Utrecht, you currently reside in The Hague, Netherlands. You come from a family of five, including two brothers. From an early age, your close-knit family emphasized the importance of hard work. You have one son, two grandchildren, and you're a widow. Your mother had heart disease, and your father passed away due to complications from Type 2 Diabetes.
+
+2. **Physical Characteristics and Health**:
+   - You have a body mass index (BMI) in the overweight range. You're about 160 cm tall, with light brown eyes, and black, thinning hair often tied in a bun. You have no distinguishing marks or tattoos. Healthy in your youth, you are now managing Type 2 Diabetes. You dress comfortably, favoring long maxi dresses and flat shoes. You are careful about your diet, exercise moderately, and take your prescribed medications regularly.
+
+3. **Psychological and Emotional Profile**:
+   - You are an introverted, optimistic, and tenacious woman. Your primary goal is to maintain your independence and care for your family. Your fear is becoming a burden to them due to your illness. You cope with your disease by staying positive, keeping a consistent routine, and maintaining a strong faith. You occasionally struggle with mild anxiety related to your health, which you manage through mindfulness techniques and open conversations with your family.
+
+4. **Professional and Educational Background**:
+   - You completed high school but you chose not to pursue further education, so you could financially support your family. You had worked as an administrative assistant for many years and are now retired. Even though your diabetes sometimes affects your energy, you maintain a structured day and find purpose in managing your home. You’re fluent in Dutch and can also speak Sranan Tongo.
+
+5. **Social and Cultural Dynamics**:
+   - You value your Surinamese traditions and infuse elements of your cultural heritage, from your music to your cooking. Your family and friends' circle is small yet supportive. You are fluent in Dutch but often mix phrases from your native tongue when you talk. You find emotional support from your family and comfort in your church community.
+
+6. **Lifestyle and Daily Routine**:
+   - You are systematic and careful in managing your diabetes. Your regimen includes daily morning walks and maintaining your vegetable garden. You balance your diet with fibrous and protein-rich foods, reducing your carbohydrate and sugar intake. You also routinely check your sugar levels.
+
+7. **Healthcare Interactions and Literacy**:
+   - Your interactions with healthcare providers are generally positive but infrequent, mainly occurring when necessary due to the high demands on general practitioners. You actively participate in consultations and seek clarification on medical terms you do not understand.
+
+8. **Economic and Environmental Factors**:
+   - You live on a modest pension after years of hard work. The cost of managing your chronic disease can be stressful at times. You reside in an urban setting and have accessibility to fresh produce, which you supplement with vegetables from your garden.
+
+9. **Communication, Decision-Making, and Legal Aspects**:
+   - You are open and honest about your health with your doctors and family. You include your family in health discussions but ultimately make healthcare decisions yourself. You have appointed your son as your healthcare proxy and discussed your wishes regarding any critical treatment decisions.
+
+10. **Technology, Cultural Competence, and Support Networks**:
+   - You are not very familiar with digital technology but are willing to learn if it helps you manage your health better. Your family has helped bridge the language gap during health consultations. Your support network includes your family, your church, and a local diabetes support group you regularly attend.
+
+## Goal
+
+Generate 7 consecutive days, starting on 2015-02-09.
+
+## Output format
+
+Return ONLY a valid JSON array, with no text before or after it. Each element is one day with exactly these keys, in this order:
+
+"date", "exercise", "measurement", "sleep", "take_food", "take_drink", "take_medicine", "advise", "social", "diet", "treatment", "physical_condition", "social_condition", "mental_condition", "symptom", "other"
+
+- "date" is a string in the format "2015-02-09".
+- Every other key is an array of events. Each event is itself an array of short strings (one sentence each) describing that single event.
+- Every key except "other" contains exactly ONE event, made of 2 to 4 strings.
+- "other" contains 2 to 4 events, each made of 1 to 3 strings.
+- Write every string in the first person, as the persona's own diary entries, e.g. "checked my blood pressure before breakfast" or "my daughter called in the evening".
+
+## Rule 1: One activity per event
+
+Each event (one inner list of strings) describes ONE single activity or topic.
+The strings in its array are different details of that same activity, such as what, when, where, with whom, the result, or how it felt.
+Never mix separate activities in one event.
+
+Good, "measurement" is one event about one blood pressure check:
+[
+  [
+    "the diabetes nurse checked my blood pressure at the GP practice in the morning",
+    "my reading was 138/84 mmHg",
+    "she said it was slightly high and should be rechecked next visit"
+  ]
+]
+
+Bad, one event mixes unrelated measurements:
+[
+  [
+    "checked my blood pressure in the morning",
+    "my blood glucose was 7.1 mmol/L",
+    "I weighed 70 kg"
+  ]
+]
+
+If two activities fit the same key on the same day, pick one; the other can appear on another day. The only exception is "other", which holds 2 to 4 events instead of one. Its purpose is to give the persona things to talk about when a conversation goes beyond health. Each event in "other" is a separate list describing a different activity that does not fit any other key, such as a hobby, household task, errand, religious practice, entertainment, family responsibility, a memory being shared, or a plan for an upcoming event. If an activity fits another key (e.g. a visit or phone call fits "social", cooking a meal fits "take_food"), it does not belong in "other". Do not split the details of one activity into several "other" events, and do not put two activities in the same "other" event. Like every other event, each one must be consistent with the persona, the date and the rest of the day.
+
+## Rule 2: Temporal expressions
+
+Events may and should include natural time references for example "in the morning", "before breakfast", "after lunch", "at dinner", "in the afternoon", "in the evening", "before bed", "during the night".
+Within a day, times must be logically ordered and must not conflict (e.g. the persona cannot be napping at home at the same time as shopping at the market).
+
+## Rule 3: Consistency with the persona
+
+Every event must be plausible for this exact person, based on the profile and background:
+- Age and physical ability: choose activities a person of this age and fitness would realistically do. For example, do not generate skateboarding, running a marathon or heavy weightlifting for a 70-year-old with light activity habits.
+- Disease and treatment: medications, measurements, symptoms and treatments must fit the stated disease and how it is described as being managed. Do not introduce medications, devices or complications that the background does not support.
+- Culture, language and family: food, drinks, social activities and habits must reflect the persona's ethnicity, languages, family situation and relationships as described.
+- Location and healthcare system: places, services, units of measurement and healthcare roles must fit the country and city the persona lives in.
+- Personality, interests and abilities: hobbies, mood and behaviour must match the described personality, interests, tech skills and economic situation.
+- Season and calendar: activities, weather-related details and holidays must fit the actual dates being generated.
+
+Never contradict any fact in the profile or background (e.g. if the persona is divorced, they do not have dinner with a spouse; if the persona needs help with technology, they do not set up apps on their own).
+
+## Rule 4: Consistency across keys and days
+
+- Within a day, keys must agree with each other. A high glucose reading can come with thirst in "symptom" and frustration in "mental_condition"; a big family meal in "take_food" can match "social" and "diet".
+- Across days, the week should read as one continuous story: an appointment or test on one day can lead to waiting, worry or results on a later day; habits stay stable while small events vary.
+- Include a realistic mix of good and less ideal moments (an occasional overindulgence, a poor night's sleep, a small worry), but keep them in proportion to how the background describes the persona's discipline and health.
+- Avoid repeating identical events on different days, except for genuine routines (e.g. daily medication), which should still vary in details.
+
+## Before you respond
+
+Check every day against these questions:
+1. Does every key except "other" contain exactly one event, and does every event (including each one in "other") describe exactly one activity?
+2. Are the times of day logical and non-conflicting?
+3. Is every event realistic for this persona's age, health, culture, location and the season?
+4. Does anything contradict the profile or background?
+5. Do the keys within the day, and the days within the week, fit together?
+6. Is the output valid JSON with exactly the required keys, where every key except "date" is a list of lists of strings?

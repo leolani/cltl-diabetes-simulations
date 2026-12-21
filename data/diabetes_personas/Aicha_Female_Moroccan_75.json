@@ -1,0 +1,756 @@
+{
+  "profile": {
+    "name": "Aicha",
+    "age": 75,
+    "gender": "Female",
+    "ethnicity": "Moroccan",
+    "nationality": "Netherlands",
+    "place_of_birth": "Amsterdam",
+    "current_residence": "Utrecht",
+    "disease": "Type 2 Diabetes"
+  },
+  "events": [
+    {
+      "date": "2015-02-09",
+      "exercise": [
+        [
+          "walked for about 25 minutes around the park near my house in the afternoon",
+          "it was cold and grey so I wore my warm coat and a woollen headscarf",
+          "I kept a steady pace and only stopped once to rest my knees"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my blood glucose with my meter right after waking up",
+          "my fasting reading was 7.4 mmol/L",
+          "I noted it in the health app on my phone"
+        ]
+      ],
+      "sleep": [
+        [
+          "went to bed around 22:30 on Sunday night",
+          "slept fairly well and woke up just before 6 AM",
+          "I felt rested even though I was a bit nervous about the blood test"
+        ]
+      ],
+      "take_food": [
+        [
+          "had a late breakfast at home after the blood test",
+          "I ate a slice of whole-grain bread with a boiled egg, olives and a drizzle of olive oil",
+          "it tasted wonderful after fasting all morning"
+        ]
+      ],
+      "take_drink": [
+        [
+          "made a pot of mint tea in the afternoon after my walk",
+          "I drank it without sugar like I have been doing for months now",
+          "it warmed me up after the cold outside"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my blood pressure tablet with water at 6 AM as usual",
+          "I waited with my metformin until after the fasting blood test",
+          "I took it with my breakfast around 8:30"
+        ]
+      ],
+      "advise": [
+        [
+          "the lab assistant at the Saltro blood collection point told me the results would go to my GP practice within a few days",
+          "she said I should eat something soon because I looked a bit pale"
+        ]
+      ],
+      "social": [
+        [
+          "called my younger sister Naima in Amsterdam in the evening",
+          "we spoke in Berber for almost an hour about her new diabetes diagnosis",
+          "I told her what helped me most when I was first diagnosed"
+        ]
+      ],
+      "diet": [
+        [
+          "made a vegetable tagine with chicken for dinner",
+          "I filled half my plate with courgette, carrots and green beans",
+          "I had only a small piece of bread to mop up the sauce"
+        ]
+      ],
+      "treatment": [
+        [
+          "went to the Saltro blood collection point early in the morning for my fasting blood test",
+          "the nurse drew two tubes for my HbA1c and kidney values",
+          "it was quick and I was home again by 8:15"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my knees felt stiff when I got out of bed in the cold morning",
+          "they loosened up after moving around the house",
+          "by the afternoon walk they felt fine"
+        ]
+      ],
+      "social_condition": [
+        [
+          "the family WhatsApp group was busy all day with photos of the grandchildren",
+          "I felt close to everyone even though I was alone at home most of the day"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I felt a little nervous about what my blood results will show on Thursday",
+          "I reminded myself that I have been careful with my food these past months",
+          "overall I stayed positive and busy"
+        ]
+      ],
+      "symptom": [
+        [
+          "felt a bit lightheaded while waiting at the blood collection point",
+          "it came from not eating since the evening before",
+          "it went away as soon as I had my breakfast"
+        ]
+      ],
+      "other": [
+        [
+          "did two loads of laundry in the late morning",
+          "I hung everything on the drying rack inside because it was too damp outside"
+        ],
+        [
+          "prayed maghrib at home in the early evening",
+          "I sat on a chair for part of the prayer to spare my knees"
+        ],
+        [
+          "watched a Moroccan cooking programme on satellite TV after dinner",
+          "I laughed because the chef used far too much sugar in the pastilla"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-10",
+      "exercise": [
+        [
+          "did a 15-minute gentle stretching routine in the living room in the early afternoon",
+          "I followed a video for seniors on my tablet",
+          "my shoulders and hips felt looser afterwards"
+        ]
+      ],
+      "measurement": [
+        [
+          "measured my blood pressure at home before breakfast",
+          "the monitor showed 144/88 mmHg",
+          "a bit higher than I would like, so I will keep an eye on it"
+        ]
+      ],
+      "sleep": [
+        [
+          "woke up around 3 AM to use the bathroom",
+          "it took me almost half an hour to fall asleep again",
+          "I got up at 6 feeling slightly groggy"
+        ]
+      ],
+      "take_food": [
+        [
+          "made a bowl of lentil soup with cumin and coriander for lunch",
+          "I ate it with a fresh tomato and cucumber salad",
+          "it kept me full until dinner"
+        ]
+      ],
+      "take_drink": [
+        [
+          "kept a 1.5-litre bottle of water on the kitchen counter all day",
+          "I logged each glass in my phone app",
+          "I finished it by the evening"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin and blood pressure tablet at 6 AM",
+          "my phone alarm reminded me right on time",
+          "I took my evening metformin with dinner"
+        ]
+      ],
+      "advise": [
+        [
+          "the medical pedicurist told me to check my feet every evening for small cuts or blisters",
+          "she advised me to rub cream on my dry heels but not between my toes",
+          "she also said never to walk barefoot, even at home"
+        ]
+      ],
+      "social": [
+        [
+          "my granddaughter Lina stopped by after school around 16:00",
+          "she told me about her exams while we chatted in a mix of Dutch and Berber",
+          "I sent her home with a container of lentil soup for her mother"
+        ]
+      ],
+      "diet": [
+        [
+          "used a smaller plate at dinner to keep my portion of rice under control",
+          "I had grilled chicken with plenty of spinach",
+          "I did not go back for seconds"
+        ]
+      ],
+      "treatment": [
+        [
+          "went to my medical pedicurist at 10 AM for my regular diabetic foot check",
+          "she cut my nails and removed some hard skin from my heels",
+          "she found no wounds or problems"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my heels are dry and slightly cracked from the cold weather",
+          "my feet stayed cold most of the day even in my slippers"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I feel lucky that my children live close enough for the grandchildren to drop by",
+          "Lina's visit made the quiet afternoon much brighter"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was frustrated with myself for smoking four cigarettes today",
+          "I know each one makes my sugar and blood pressure harder to control",
+          "I am determined to cut down further"
+        ]
+      ],
+      "symptom": [
+        [
+          "had a dry cough when I got up in the morning",
+          "it eased after my first cup of warm water",
+          "I know it comes from the smoking"
+        ]
+      ],
+      "other": [
+        [
+          "paid my energy bill through online banking after breakfast"
+        ],
+        [
+          "reorganised my spice cupboard in the evening",
+          "I threw out an old jar of ras el hanout and labelled the new jars"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-11",
+      "exercise": [
+        [
+          "walked to the community centre with my friend Khadija in the early afternoon",
+          "it took about 20 minutes each way",
+          "the sun came out for a while which made it pleasant"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my blood glucose two hours after lunch, just before leaving the house",
+          "the reading was 8.9 mmol/L",
+          "a little high, maybe because of the bread at lunch"
+        ]
+      ],
+      "sleep": [
+        [
+          "went to bed at 22:00 on Tuesday after a quiet evening",
+          "slept straight through until 6 AM",
+          "it was my best night's sleep so far this week"
+        ]
+      ],
+      "take_food": [
+        [
+          "had an early lunch at 11:30 before going out",
+          "I ate a whole-grain sandwich with tuna, tomato and red onion",
+          "and a small orange afterwards"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank a cup of black coffee at the support group",
+          "I skipped the sugar and the milk",
+          "one cup was enough because coffee makes me jittery"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my tablets at 6 AM with a glass of water",
+          "had my breakfast half an hour later",
+          "took my evening metformin with dinner at 18:30"
+        ]
+      ],
+      "advise": [
+        [
+          "at the support group a dietitian explained how to read food labels",
+          "she showed us how to look at the line 'of which sugars' on the packaging",
+          "she warned that many 'light' products still contain a lot of carbohydrates"
+        ]
+      ],
+      "social": [
+        [
+          "attended the diabetes support group at the community centre from 14:30 to 16:00",
+          "there were about twelve of us, including a new member from a Turkish background",
+          "I helped translate for an older Moroccan man who speaks little Dutch"
+        ]
+      ],
+      "diet": [
+        [
+          "there was a plate of speculaas biscuits on the table at the support group",
+          "I politely said no and ate a few unsalted nuts from my bag instead",
+          "I was proud of myself"
+        ]
+      ],
+      "treatment": [
+        [
+          "rubbed the foot cream into my heels before bed",
+          "I checked both feet with a hand mirror like the pedicurist told me",
+          "no cuts or redness"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my legs felt tired after walking to and from the community centre",
+          "I put my feet up on the sofa for a while when I got home"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I enjoyed being part of the group and sharing experiences",
+          "it feels good to help others with my languages"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "in the evening I started to worry a little about tomorrow's results",
+          "I calmed myself by writing down questions for the practice nurse"
+        ]
+      ],
+      "symptom": [
+        [
+          "had a mild headache in the late evening",
+          "I drank a glass of water and it faded before I went to sleep"
+        ]
+      ],
+      "other": [
+        [
+          "ironed my blue djellaba in the morning to wear on Friday when the family comes"
+        ],
+        [
+          "wrote a shopping list for Friday's couscous on my phone",
+          "I added extra turnips, carrots and pumpkin"
+        ],
+        [
+          "watched the eight o'clock news on NOS after dinner"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-12",
+      "exercise": [
+        [
+          "walked home from the GP practice the long way through the park",
+          "it took about 30 minutes",
+          "I wanted to clear my head after hearing my results"
+        ]
+      ],
+      "measurement": [
+        [
+          "the practice nurse told me my HbA1c came back at 55 mmol/mol",
+          "last time in November it was 52",
+          "my kidney values were normal"
+        ]
+      ],
+      "sleep": [
+        [
+          "went to bed late because I kept thinking about today's appointment",
+          "fell asleep around midnight and woke at 6",
+          "I felt a little tired in the morning"
+        ]
+      ],
+      "take_food": [
+        [
+          "made grilled sardines with chermoula for dinner",
+          "I served them with a cooked carrot salad with cumin, without the usual sugar",
+          "it reminded me of my years in the restaurant kitchen"
+        ]
+      ],
+      "take_drink": [
+        [
+          "made a cup of lemon verbena tea before bed",
+          "it helps me relax and has no caffeine"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin and blood pressure tablet at 6 AM as usual",
+          "the nurse confirmed I should continue with the same tablets",
+          "no changes for now"
+        ]
+      ],
+      "advise": [
+        [
+          "the practice nurse advised me to walk at least 30 minutes every day",
+          "she said quitting smoking completely would help both my sugar and my blood pressure",
+          "we agreed on a quit date of Monday 23 February"
+        ]
+      ],
+      "social": [
+        [
+          "my son Youssef called during his lunch break to hear about my results",
+          "he said he was proud of me for trying to stop smoking",
+          "he offered to go for a walk with me on Sunday"
+        ]
+      ],
+      "diet": [
+        [
+          "decided to swap white baguette for whole-wheat bread from now on",
+          "I bought a whole-wheat loaf at the bakery on my walk home"
+        ]
+      ],
+      "treatment": [
+        [
+          "had my quarterly diabetes check with the practice nurse at 10:30",
+          "she measured my blood pressure at 142/86 mmHg and my weight at 81.5 kg",
+          "we went through my blood results together"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my knees felt good today despite the long walk",
+          "I had more energy than yesterday"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I felt supported by my family and the practice nurse",
+          "everyone is cheering me on to stop smoking"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was a little disappointed that my HbA1c went up slightly",
+          "the nurse said it is still close to target",
+          "having a quit date makes me feel motivated"
+        ]
+      ],
+      "symptom": [
+        [
+          "had mild heartburn after the spicy sardines in the evening",
+          "it settled after I sat upright for a while"
+        ]
+      ],
+      "other": [
+        [
+          "took the bus to Kanaalstraat in Lombok in the afternoon",
+          "I bought lamb, vegetables and fresh coriander for tomorrow's couscous"
+        ],
+        [
+          "downloaded a stop-smoking app in the evening and entered my quit date",
+          "it will count my smoke-free days and the money I save"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-13",
+      "exercise": [
+        [
+          "took a 15-minute walk around the block with three of my grandchildren after lunch",
+          "the youngest held my hand the whole way",
+          "it helped me digest the big meal"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my blood glucose two hours after the family lunch",
+          "it was 10.3 mmol/L",
+          "higher than usual because I had a second helping of couscous"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept well from 22:30 until almost 6 AM",
+          "I didn't wake up once during the night"
+        ]
+      ],
+      "take_food": [
+        [
+          "cooked a seven-vegetable couscous with lamb for the family lunch",
+          "I started at 9 so it would be ready when the men came back from the mosque",
+          "everyone said it tasted just like my restaurant couscous"
+        ]
+      ],
+      "take_drink": [
+        [
+          "made two pots of mint tea after lunch",
+          "one sweet for the family and one without sugar for me"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin and blood pressure tablet at 6 AM",
+          "took my evening metformin at 19:00 with a light snack"
+        ]
+      ],
+      "advise": [
+        [
+          "my daughter Fatima suggested I put a small bowl of couscous aside for myself before serving the others",
+          "that way I can control my portion better next time"
+        ]
+      ],
+      "social": [
+        [
+          "my children Fatima and Karim came for lunch around 14:00 with their families",
+          "the men came straight from Friday prayer at the mosque",
+          "the house was full of noise and laughter"
+        ]
+      ],
+      "diet": [
+        [
+          "I allowed myself a second small helping of couscous",
+          "but I skipped the seffa with cinnamon and powdered sugar that Fatima brought",
+          "I ate a few mandarin segments instead"
+        ]
+      ],
+      "treatment": [
+        [
+          "when I craved a cigarette in the evening I did the breathing exercise from the stop-smoking leaflet",
+          "I breathed in slowly through my nose for four counts and out for six",
+          "after a few minutes the craving passed"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my lower back was sore from standing in the kitchen all morning",
+          "I sat with a hot water bottle against it in the evening"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I felt so happy having my family around the table",
+          "this Friday couscous tradition keeps us all close"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was a bit annoyed with myself for the second helping",
+          "but I reminded myself that one family meal does not undo my efforts"
+        ]
+      ],
+      "symptom": [
+        [
+          "felt thirsty in the late afternoon",
+          "probably because my sugar was higher after lunch"
+        ]
+      ],
+      "other": [
+        [
+          "read Surah Al-Kahf in the early morning as I do every Friday"
+        ],
+        [
+          "backed up the photos of the grandchildren from my phone to the computer after everyone left"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-14",
+      "exercise": [
+        [
+          "walked around the Saturday market at Vredenburg with my neighbour Ans in the morning",
+          "we were on our feet for about an hour",
+          "I took the bus there and back to save my energy"
+        ]
+      ],
+      "measurement": [
+        [
+          "weighed myself on the bathroom scale before breakfast",
+          "the scale showed 81.2 kg",
+          "slightly less than at the practice on Thursday"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept a little restlessly after the busy family day",
+          "my back ached when I turned over",
+          "I got up at 6:15"
+        ]
+      ],
+      "take_food": [
+        [
+          "had a bowl of harira for lunch after the market",
+          "I made it with lots of lentils and chickpeas and only a little vermicelli",
+          "with a wedge of lemon squeezed on top"
+        ]
+      ],
+      "take_drink": [
+        [
+          "Ans and I stopped for a drink at a café near the market",
+          "I ordered fresh mint tea and left the honey on the saucer"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my tablets at 6:15 right after getting up",
+          "the phone reminder had already gone off while I was still in bed"
+        ]
+      ],
+      "advise": [
+        [
+          "Ans, who quit smoking ten years ago, told me to throw away my ashtray before my quit date",
+          "she said to keep my hands busy when a craving comes"
+        ]
+      ],
+      "social": [
+        [
+          "had a video call with my son Youssef's family in the evening",
+          "my grandchildren showed me the drawings they made for Valentine's Day",
+          "they promised to give them to me tomorrow"
+        ]
+      ],
+      "diet": [
+        [
+          "at the market I bought fresh vegetables, fish and a bag of unsalted almonds",
+          "I walked past the stroopwafel stand without buying anything"
+        ]
+      ],
+      "treatment": [
+        [
+          "rubbed a warming muscle cream on my lower back in the afternoon",
+          "then I rested on the sofa for half an hour"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my back was still stiff from yesterday's cooking",
+          "it improved after moving around at the market"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I am lucky to have a good neighbour like Ans who keeps me company",
+          "even on Valentine's Day I don't feel alone"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt a bit melancholic in the evening thinking about my late husband",
+          "but I also felt grateful for all the years we had together"
+        ]
+      ],
+      "symptom": [
+        [
+          "my hands were very cold at the market even with my gloves on",
+          "they warmed up once we were inside the café"
+        ]
+      ],
+      "other": [
+        [
+          "looked through our old wedding photos in the evening",
+          "I remembered how my husband always brought me roses on this day, even though we never really celebrated it"
+        ],
+        [
+          "prayed isha before bed and made a dua for my husband"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-15",
+      "exercise": [
+        [
+          "Youssef picked me up in the late morning for a walk in Máximapark",
+          "we walked about 40 minutes at an easy pace",
+          "it was chilly but dry"
+        ]
+      ],
+      "measurement": [
+        [
+          "measured my blood pressure at home before breakfast",
+          "it was 136/82 mmHg",
+          "my best reading this week"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept well for about seven and a half hours",
+          "I woke up before my alarm feeling fresh"
+        ]
+      ],
+      "take_food": [
+        [
+          "had lunch at Youssef's house after our walk",
+          "my daughter-in-law made grilled chicken with vegetables and a little brown rice",
+          "she had cooked it with my diabetes in mind"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank water with a slice of lemon during the afternoon at Youssef's house",
+          "the children had soft drinks but I didn't touch them"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "filled my weekly pill organiser in the evening",
+          "I checked I have enough metformin and blood pressure tablets for next week",
+          "I will ask the pharmacy for a refill on Tuesday"
+        ]
+      ],
+      "advise": [
+        [
+          "Youssef suggested I join the neighbourhood walking group on Tuesday mornings",
+          "he said it would help me reach 30 minutes of walking every day"
+        ]
+      ],
+      "social": [
+        [
+          "spent the afternoon at Youssef's house with his wife and children",
+          "we played a board game and talked in Berber and Dutch",
+          "the children gave me their Valentine's drawings to take home"
+        ]
+      ],
+      "diet": [
+        [
+          "kept dinner light because lunch was filling",
+          "I had a green salad with a boiled egg and a few olives"
+        ]
+      ],
+      "treatment": [
+        [
+          "reviewed my cigarette count for the week in the stop-smoking app",
+          "I went from five a day on Monday to two today",
+          "I will keep cutting down until my quit date"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my back pain is completely gone",
+          "my legs felt strong during the walk"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I feel surrounded by love from my children",
+          "they all want to help me stay healthy and independent"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "ended the week feeling optimistic",
+          "my blood pressure is improving and I am smoking less",
+          "I feel ready for my quit date"
+        ]
+      ],
+      "symptom": [
+        [
+          "my morning cough was milder than earlier in the week",
+          "I only coughed a few times after getting up"
+        ]
+      ],
+      "other": [
+        [
+          "hung the grandchildren's Valentine's drawings on my fridge when I got home"
+        ],
+        [
+          "watched a football match on TV in the evening",
+          "I cheered loudly even though I was alone in the living room"
+        ]
+      ]
+    }
+  ],
+  "content": "1. **Personal and Demographic Background**:\n   - Your name is Aicha, a 75-year-old female of Moroccan descent, born and raised in Amsterdam, Netherlands. You currently reside in Utrecht. Being proudly Moroccan-Dutch, you hold both cultural heritages close to your heart. You are a widow, previously married to your high school sweetheart, and together you had three children, all of whom now have their own families. You are a proud grandmother of seven. With respect to family medical history, your father had type 2 diabetes, and your younger sister was recently diagnosed with the disease.\n\n2. **Physical Characteristics and Health**:\n   - You are a short, curvy woman, standing about 5 feet 2 inches tall and weighing 180 pounds. Your skin carries a beautiful olive undertone, and your eyes are a deep brown, matching your greying coarse hair that you wear in a low bun. You do not have any tattoos or distinguishing features. You have been diagnosed with Type 2 Diabetes and deal with hypertension, struggling to maintain your general health pretty well. You dress eclectically, combining contemporary Dutch fashion with traditional Moroccan clothing.\n\n3. **Psychological and Emotional Profile**:\n   - You are an extroverted optimist. Despite your age and health challenges, you remain active and try to maintain positivity. You aspire to live an active life and wish to see all your grandchildren grow up. Your biggest fear is becoming dependent on others due to your health. You cope with your diseases through education and understanding, manifesting a strong will to manage your health actively. So far, you have not had any significant mental health issues.\n\n4. **Professional and Educational Background**:\n   - You completed your secondary education in Amsterdam. You worked as a chef at a local Moroccan restaurant until you retired at 65. Through your extensive work history, you are skilled at multitasking and problem-solving. In addition, you are fluent in Dutch, Berber, and Arabic.\n\n5. **Social and Cultural Dynamics**:\n   - You have a large social circle, including your children, grandchildren, siblings, and friends from your neighborhood and church. You actively participate in social and cultural events. As a devout Muslim, you have also adapted your religious practices to maintain your health. You communicate primarily in Berber with your family and Dutch with friends and healthcare providers.\n\n6. **Lifestyle and Daily Routine**:\n   - You wake up early around 6 AM, take your medications, and then prepare breakfast. You are making concerted efforts to manage your diet more strictly and incorporate daily walks into your routine, although your physical activity is limited due to your age and health conditions. You abstain from sweets and foods high in sugar. However, recently you struggled with a smoking addiction, which you are actively trying to quit as it complicates your diabetes management.\n\n7. **Healthcare Interactions and Literacy**:\n   - Your relationship with your healthcare providers is generally good, but visits are infrequent and focused due to the high demand on general practitioners. You comply with your medication regimen and maintain a strong desire to understand your health conditions thoroughly.\n\n8. **Economic and Environmental Factors**:\n   - You live comfortably, having worked for many years and saved for your retirement. You reside in a good neighborhood in Utrecht with easy access to community resources and healthcare facilities.\n\n9. **Communication, Decision-Making, and Legal Aspects**:\n   - You balance listening to your doctors' advice with making your own decisions about healthcare. You believe in individual autonomy in making health decisions.\n\n10. **Technology, Cultural Competence, and Support Networks**:\n   - You embrace technology and use it for reminders for medication, appointments, and keeping in touch with family. You often attend local support groups for people living with diabetes. Your healthcare providers are culturally sensitive, understanding your language needs and incorporating your Moroccan heritage into your care plan."
+}

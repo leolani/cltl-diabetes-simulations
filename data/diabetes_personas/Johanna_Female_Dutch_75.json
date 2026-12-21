@@ -1,0 +1,774 @@
+{
+  "profile": {
+    "name": "Johanna",
+    "age": 75,
+    "gender": "Female",
+    "ethnicity": "Dutch",
+    "nationality": "Netherlands",
+    "place_of_birth": "The Hague",
+    "current_residence": "Rotterdam",
+    "disease": "Type 2 Diabetes"
+  },
+  "events": [
+    {
+      "date": "2015-02-09",
+      "exercise": [
+        [
+          "took my afternoon walk through the Vroesenpark around two o'clock",
+          "walked slowly for about thirty minutes because some paths were still frosty",
+          "wore my warm wool coat, scarf and gloves"
+        ]
+      ],
+      "measurement": [
+        [
+          "the praktijkondersteuner at my GP practice drew blood for my three-monthly HbA1c test",
+          "I had to come in fasting, so my appointment was at half past eight in the morning",
+          "she said the results would be ready by Thursday"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept rather restlessly last night because the blood test was on my mind",
+          "woke up at six, before my alarm went off",
+          "went to bed early tonight at ten to catch up"
+        ]
+      ],
+      "take_food": [
+        [
+          "had a late breakfast at home around ten, after the blood test",
+          "two slices of volkoren bread with jong belegen cheese and a boiled egg",
+          "it tasted wonderful after waiting so long"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank a mug of coffee with a splash of semi-skimmed milk with my late breakfast",
+          "before the blood test I only had a glass of water"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my morning metformin tablet with my late breakfast instead of at eight",
+          "my phone reminder went off while I was still in the waiting room",
+          "took the evening tablet with dinner as usual"
+        ]
+      ],
+      "advise": [
+        [
+          "the praktijkondersteuner reminded me to check my feet every evening",
+          "she said cold weather and heavy winter shoes can cause sores I might not notice",
+          "I promised to look out for red spots and blisters"
+        ]
+      ],
+      "social": [
+        [
+          "my son Pieter phoned in the evening to ask how the check-up went",
+          "I told him the results would come on Thursday",
+          "he said he would come over on Saturday with the children"
+        ]
+      ],
+      "diet": [
+        [
+          "kept my meals light and low in carbohydrates today",
+          "for lunch I had a big bowl of vegetable soup without bread",
+          "I skipped the biscuit with my afternoon tea"
+        ]
+      ],
+      "treatment": [
+        [
+          "checked my feet before bed as the nurse advised",
+          "rubbed urea foot cream from the pharmacy into my dry heels",
+          "no sores or red spots, thankfully"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt a bit weak and hungry in the waiting room before I had eaten",
+          "felt much better after breakfast",
+          "my energy was fine for the rest of the day"
+        ]
+      ],
+      "social_condition": [
+        [
+          "felt well looked after today with Pieter checking in on me",
+          "it's comforting to know my children keep an eye on me",
+          "I don't feel alone with my diabetes"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was a little nervous about the blood test results",
+          "my mother's diabetes got worse at my age and I sometimes think about that",
+          "I told myself that worrying won't change the numbers"
+        ]
+      ],
+      "symptom": [
+        [
+          "my fingers were cold and stiff during the walk",
+          "it's my usual winter arthritis in the hands",
+          "they loosened up once I was home and warm"
+        ]
+      ],
+      "other": [
+        [
+          "started a new Dutch novel I borrowed from the library",
+          "read two chapters in my armchair after dinner"
+        ],
+        [
+          "went out into my little back garden to look for the first snowdrops",
+          "a few were just poking through near the fence"
+        ],
+        [
+          "wrote a shopping list for the Saturday market at Binnenrotte"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-10",
+      "exercise": [
+        [
+          "did my morning exercises at seven in the kitchen",
+          "twenty minutes of stretching and gentle knee bends holding on to the counter",
+          "my knees were stiff at first but loosened up"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my fasting blood sugar with my meter before breakfast",
+          "it was 7.4 mmol/L",
+          "a little higher than I like, maybe because of yesterday's late breakfast"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept well after going to bed early",
+          "almost eight hours without waking",
+          "felt rested when I got up"
+        ]
+      ],
+      "take_food": [
+        [
+          "ate my lunch in the staff room at the library around twelve",
+          "a wholegrain roll with chicken and cucumber that I brought from home",
+          "and an apple afterwards"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank two cups of tea at the library during the morning",
+          "no sugar, just a slice of lemon"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin at eight with breakfast",
+          "my phone beeped right on time",
+          "took the second tablet at dinner around six"
+        ]
+      ],
+      "advise": [
+        [
+          "my colleague Els, who also has diabetes, told me to always carry something sweet in my bag",
+          "she once felt shaky on the tram and had nothing with her",
+          "I put a roll of dextrose tablets in my handbag"
+        ]
+      ],
+      "social": [
+        [
+          "volunteered at the Centrale Bibliotheek at Blaak from ten until two",
+          "I sorted returned books and read to a small group of toddlers",
+          "the little ones loved the Nijntje story"
+        ]
+      ],
+      "diet": [
+        [
+          "there was cake for a colleague's birthday at the library",
+          "I just had my tea while the others had a slice",
+          "I felt proud of myself for saying no"
+        ]
+      ],
+      "treatment": [
+        [
+          "drank a cup of cinnamon tea in the evening",
+          "I use it as a natural remedy alongside my tablets",
+          "my GP said it's fine as long as I keep taking my medicine"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my legs were tired after standing at the returns trolley",
+          "I sat down with my feet up for a while when I got home",
+          "otherwise I felt quite energetic"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I always feel useful and part of a team at the library",
+          "the younger staff treat me like their grandmother"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was in a cheerful mood all day",
+          "being among books takes my mind off the test results"
+        ]
+      ],
+      "symptom": [
+        [
+          "my lower back ached a bit in the afternoon",
+          "probably from bending over the book trolleys",
+          "a warm shower in the evening helped"
+        ]
+      ],
+      "other": [
+        [
+          "borrowed a book about Dutch cottage gardens to plan my spring borders",
+          "I want to try more perennials this year"
+        ],
+        [
+          "took the tram home from Blaak at about half past two"
+        ],
+        [
+          "ironed my blouses in the evening while listening to the radio"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-11",
+      "exercise": [
+        [
+          "took only a short walk around the block in the afternoon",
+          "about ten minutes, because my knees were aching in the damp cold",
+          "I skipped my usual walk in the park"
+        ]
+      ],
+      "measurement": [
+        [
+          "weighed myself on the bathroom scale after getting up",
+          "the scale said 77.8 kg",
+          "that's half a kilo less than last month"
+        ]
+      ],
+      "sleep": [
+        [
+          "woke up around three in the night with aching knees",
+          "lay awake for almost an hour before I fell asleep again",
+          "got up later than usual, at half past seven"
+        ]
+      ],
+      "take_food": [
+        [
+          "made a pot of erwtensoep for lunch",
+          "I added plenty of celeriac and leek and only a little rookworst",
+          "put the rest in the fridge in portions for later in the week"
+        ]
+      ],
+      "take_drink": [
+        [
+          "had a glass of karnemelk with my lunch",
+          "it's the drink my mother always gave us with soup"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and dinner as usual",
+          "also took a paracetamol in the morning for my knees",
+          "the pharmacist told me before that paracetamol is fine with my diabetes tablets"
+        ]
+      ],
+      "advise": [
+        [
+          "the diabetes nurse visiting our support group said cold weather often makes us less active",
+          "she advised doing indoor exercises on days when walking is difficult",
+          "she suggested marching on the spot during the evening news"
+        ]
+      ],
+      "social": [
+        [
+          "went to my diabetes support group at the community centre at seven in the evening",
+          "my friend Ria picked me up in her car because of my knees",
+          "we talked about getting through the winter and swapped healthy recipes"
+        ]
+      ],
+      "diet": [
+        [
+          "kept my portions moderate because I was less active today",
+          "had tea without a biscuit at the support group",
+          "ate plenty of vegetables at dinner"
+        ]
+      ],
+      "treatment": [
+        [
+          "put a warm wheat bag on my knees for twenty minutes in the morning",
+          "the warmth eased the stiffness",
+          "I warmed it up again before going to the meeting"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my knees were stiff and sore most of the day",
+          "my arthritis always flares in this damp February weather",
+          "I moved around the house slowly"
+        ]
+      ],
+      "social_condition": [
+        [
+          "felt very connected to the people at the support group tonight",
+          "it's good to be with others who understand",
+          "I came home feeling stronger"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "was frustrated in the morning that I couldn't take my usual walk",
+          "I worry about losing my independence when my body slows down",
+          "the meeting lifted my spirits again"
+        ]
+      ],
+      "symptom": [
+        [
+          "aching pain in both knees, worse when climbing the stairs",
+          "it was worst in the morning",
+          "it eased to a dull ache by the evening"
+        ]
+      ],
+      "other": [
+        [
+          "looked through my seed catalogue in the afternoon",
+          "marked the beans and lettuce I want for my vegetable patch"
+        ],
+        [
+          "sorted old photos of my late husband Henk and me for my granddaughter Sanne",
+          "she needs them for a school project about grandparents"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-12",
+      "exercise": [
+        [
+          "went to the Vroesenpark in the afternoon despite the cold",
+          "walked for forty minutes, my longest walk this week",
+          "my knees felt much better than yesterday"
+        ]
+      ],
+      "measurement": [
+        [
+          "the praktijkondersteuner phoned in the morning with my blood test results",
+          "my HbA1c was 55 mmol/mol",
+          "last time it was 51, so it has gone up a little"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept well, apart from getting up once for the toilet",
+          "about seven hours in total",
+          "woke up at half past six"
+        ]
+      ],
+      "take_food": [
+        [
+          "cooked a piece of kabeljauw with green beans for dinner",
+          "I had only two small potatoes with it",
+          "simple, but very tasty"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank more water than usual today, about six glasses",
+          "I felt thirsty in the afternoon and wanted to stay well hydrated"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my morning metformin at eight with my oatmeal",
+          "almost forgot the evening tablet, but my phone reminded me",
+          "took it with dinner around six"
+        ]
+      ],
+      "advise": [
+        [
+          "the praktijkondersteuner said there's no need to change my medication yet",
+          "she advised me to keep walking every day and watch the bread and potatoes in winter meals",
+          "we will check my HbA1c again in three months"
+        ]
+      ],
+      "social": [
+        [
+          "called my daughter Marieke after lunch to tell her my result",
+          "she reassured me that it was only a small rise",
+          "she offered to walk with me on Sundays"
+        ]
+      ],
+      "diet": [
+        [
+          "started writing down everything I eat in a little notebook",
+          "I want to see where the extra carbohydrates sneak in",
+          "I noticed I've been eating more potatoes in my winter stews"
+        ]
+      ],
+      "treatment": [
+        [
+          "rubbed arnica gel on my knees before going out for my walk",
+          "it's a natural remedy a friend from the support group recommended",
+          "the warming feeling helps me get going"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt fit and energetic after my long walk",
+          "my knees were much less stiff than yesterday"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I feel lucky to have my children so close by",
+          "Marieke's offer to walk together meant a lot to me"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "I was disappointed when I heard the number this morning",
+          "after a cup of tea I decided to see it as a nudge to do better",
+          "I made a little plan for the coming weeks"
+        ]
+      ],
+      "symptom": [
+        [
+          "felt quite thirsty in the afternoon",
+          "I'm not sure if it was the central heating or my sugar",
+          "I'll keep an eye on it"
+        ]
+      ],
+      "other": [
+        [
+          "wrote a birthday card to my old school friend Truus in The Hague",
+          "dropped it in the postbox on the way to the park"
+        ],
+        [
+          "did the crossword in the newspaper in the evening"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-13",
+      "exercise": [
+        [
+          "joined the gentle exercise class for over-65s at the community centre at ten",
+          "we did chair exercises and light stretches for an hour",
+          "I could do all the movements today"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my blood sugar two hours after dinner",
+          "it was 7.9 mmol/L",
+          "better than I expected after a busy day"
+        ]
+      ],
+      "sleep": [
+        [
+          "went to bed at half past ten after the news",
+          "slept soundly through the night",
+          "dreamt about my old school library"
+        ]
+      ],
+      "take_food": [
+        [
+          "had lunch at the Markthal with my friend Ria around half past twelve",
+          "I ordered a fish soup with a slice of rye bread",
+          "we sat looking up at the colourful painted ceiling"
+        ]
+      ],
+      "take_drink": [
+        [
+          "had a glass of sparkling water with lemon at lunch",
+          "Ria had a glass of white wine, but I said no thank you"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast at eight",
+          "took the evening tablet a bit later than usual because dinner was late"
+        ]
+      ],
+      "advise": [
+        [
+          "Ria told me her doctor recommends eating the vegetables first and the starchy food last",
+          "she says it keeps her blood sugar steadier",
+          "I decided to try it at dinner"
+        ]
+      ],
+      "social": [
+        [
+          "my granddaughter Sanne, Marieke's daughter, came by after school around half past four",
+          "she picked up the photos of Henk and me for her school project",
+          "she brought me a bunch of tulips for Valentine's Day"
+        ]
+      ],
+      "diet": [
+        [
+          "tried eating my vegetables first at dinner as Ria suggested",
+          "ate my small portion of potatoes last",
+          "my sugar after dinner seemed a bit better for it"
+        ]
+      ],
+      "treatment": [
+        [
+          "drank a cup of cinnamon tea after dinner",
+          "I've been having it most evenings this winter",
+          "it helps me resist something sweet before bed"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt pleasantly tired after the exercise class",
+          "my knees gave me no trouble today"
+        ]
+      ],
+      "social_condition": [
+        [
+          "it was a lovely sociable day with Ria and Sanne",
+          "I feel blessed to have good friends and family around me"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt much more positive than yesterday",
+          "the HbA1c result doesn't feel so heavy any more"
+        ]
+      ],
+      "symptom": [
+        [
+          "had a mild headache in the late afternoon",
+          "I think I hadn't drunk enough water while I was out",
+          "it went away after a glass of water"
+        ]
+      ],
+      "other": [
+        [
+          "bought a bag of mandarins and some leeks at the stalls near the Markthal"
+        ],
+        [
+          "put Sanne's tulips in my blue Delft vase on the dining table"
+        ],
+        [
+          "watched the NOS Journaal at eight in the evening"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-14",
+      "exercise": [
+        [
+          "did my morning stretches at seven",
+          "fifteen minutes of shoulder rolls, ankle circles and gentle knee bends",
+          "it felt easier than earlier in the week"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my fasting blood sugar before breakfast",
+          "it was 6.8 mmol/L",
+          "the best reading I've had in weeks"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept about seven and a half hours",
+          "woke once at five but went back to sleep easily"
+        ]
+      ],
+      "take_food": [
+        [
+          "made lunch for Pieter and the grandchildren at noon",
+          "wholegrain sandwiches with eggs, cheese and tomato from the market",
+          "I had one sandwich and a big plate of raw vegetables"
+        ]
+      ],
+      "take_drink": [
+        [
+          "made a pot of tea for lunch",
+          "the children had lemonade, I stuck to tea without sugar"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin at eight with breakfast",
+          "took the evening tablet at six with my soup"
+        ]
+      ],
+      "advise": [
+        [
+          "Pieter suggested counting my steps to stay motivated",
+          "he set up a step counter on my phone for me",
+          "he advised me to aim for about 6,000 steps a day"
+        ]
+      ],
+      "social": [
+        [
+          "Pieter came over at noon with his children Daan and Lotte",
+          "after lunch we played Mens erger je niet at the dining table",
+          "they went home around four"
+        ]
+      ],
+      "diet": [
+        [
+          "had a slice of appeltaart with whipped cream that Pieter brought",
+          "I knew it wasn't the best choice, but it was a special day",
+          "I made up for it with a light vegetable soup for dinner"
+        ]
+      ],
+      "treatment": [
+        [
+          "cleaned the blister on my toe before bed and covered it with a sterile plaster",
+          "I'll check it every day as the nurse taught me",
+          "I'll wear my old comfortable boots until it heals"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt good and energetic for most of the day",
+          "a bit tired after the grandchildren left"
+        ]
+      ],
+      "social_condition": [
+        [
+          "my house was full and lively today",
+          "I love being part of my grandchildren's lives"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "thought a lot about Henk on Valentine's Day",
+          "he always brought me red tulips on the fourteenth of February",
+          "I felt a little sad in the evening, but grateful for our years together"
+        ]
+      ],
+      "symptom": [
+        [
+          "noticed a small blister on my left little toe when I checked my feet in the evening",
+          "probably from walking in my new winter boots on Thursday",
+          "it was a bit tender but not red or swollen"
+        ]
+      ],
+      "other": [
+        [
+          "went to the Binnenrotte market at nine in the morning",
+          "bought fresh vegetables, eggs and a piece of Gouda"
+        ],
+        [
+          "put a framed photo of Henk next to Sanne's tulips"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-15",
+      "exercise": [
+        [
+          "walked in the Kralingse Bos with Marieke in the afternoon",
+          "we went part of the way around the lake for about forty-five minutes",
+          "my new step counter showed 6,400 steps by the end of the day"
+        ]
+      ],
+      "measurement": [
+        [
+          "checked my blood sugar before lunch",
+          "it was 6.3 mmol/L",
+          "good to see after yesterday's appeltaart"
+        ]
+      ],
+      "sleep": [
+        [
+          "didn't sleep well, I kept waking up thinking about Henk",
+          "only about six hours in total",
+          "got up at seven feeling a bit groggy"
+        ]
+      ],
+      "take_food": [
+        [
+          "had dinner at Marieke's house in the evening",
+          "she made roast chicken with oven vegetables and a little brown rice",
+          "her husband Joris carved the chicken"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank a cup of black coffee at the café by the lake after our walk",
+          "Marieke had a hot chocolate, but I didn't mind"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my morning metformin with breakfast",
+          "brought my evening tablet in my handbag and took it with dinner at Marieke's"
+        ]
+      ],
+      "advise": [
+        [
+          "Marieke advised me to buy winter boots with more room for my toes",
+          "she said I shouldn't risk more blisters with my diabetes",
+          "she will come shoe shopping with me next week"
+        ]
+      ],
+      "social": [
+        [
+          "my youngest son Joost phoned from Utrecht in the morning",
+          "he asked about my HbA1c result and my knees",
+          "he is coming to visit next month"
+        ]
+      ],
+      "diet": [
+        [
+          "kept to a modest plate at dinner at Marieke's",
+          "plenty of vegetables and just a small scoop of rice",
+          "I said no to dessert after yesterday's appeltaart"
+        ]
+      ],
+      "treatment": [
+        [
+          "changed the plaster on my blistered toe in the morning",
+          "it looked clean with no redness",
+          "put on a fresh plaster and soft wool socks before the walk"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt tired in the morning after a poor night",
+          "the fresh air on the walk woke me up nicely"
+        ]
+      ],
+      "social_condition": [
+        [
+          "I felt surrounded by my family this weekend",
+          "all three of my children were in touch with me in two days"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "started the day feeling low and missing Henk",
+          "by the evening I felt content and hopeful about the new week"
+        ]
+      ],
+      "symptom": [
+        [
+          "the blister on my little toe was a bit sore when I walked",
+          "it didn't stop me from finishing the walk"
+        ]
+      ],
+      "other": [
+        [
+          "read the Sunday paper with my coffee in the morning"
+        ],
+        [
+          "saw on the news that carnival had started in Brabant and Limburg",
+          "we don't celebrate it much here in Rotterdam, but I enjoyed the colourful costumes"
+        ],
+        [
+          "wrote my Tuesday library shift and the shoe shopping trip in my paper diary"
+        ]
+      ]
+    }
+  ],
+  "content": "1. **Personal and Demographic Background**:\n   - Your name is Johanna, a 75-year-old female of Dutch ethnicity, born and raised in The Hague, Netherlands, and currently residing in the bustling city of Rotterdam. Your family consists of three children who have their own families. Running in your family is a history of chronic illnesses, particularly Type 2 Diabetes\u2014 notably, your mother also suffered from the same.\n\n2. **Physical Characteristics and Health**:\n   - You stand at 5\u20196\u201d with a full-bodied frame. Your skin is fair but worn with age, your eyes a sparkling blue, and your hair, once a vibrant blonde, is now a soft white. You wear a pair of spectacles and are often seen in comfortable, warm clothes. Besides Type 2 Diabetes, you are prone to mild arthritis in the colder months. You follow a nutritious diet, regular sleep patterns, and an exercise routine to manage your disease. As part of your treatment, you take oral medication along with some natural remedies.\n\n3. **Psychological and Emotional Profile**:\n   - You are a kind-hearted soul and an optimist despite the challenges you encounter. Though you sometimes fear the progression of your disease and the toll it could take on your independence, you maintain an overall positive outlook. You aspire to live a healthy, fulfilling life amidst your loved ones. You enjoy spending time in your garden, finding the interaction with nature therapeutic for stressful times.\n\n4. **Professional and Educational Background**:\n   - You have a high school diploma and worked as a school librarian throughout your career, a job you loved dearly due to your love for books. You had to retire early owing to your diagnosis, but you continue volunteering at the local library. You're fluent in Dutch, English, and a bit of German.\n\n5. **Social and Cultural Dynamics**:\n   - You are a widow with a close circle of friends and a large family comprising your children and grandchildren. You value your Dutch traditions and incorporate them into your everyday life. Your direct communication style is appreciated in your social circle. You derive great strength and support from your family and the diabetes support group you attend.\n\n6. **Lifestyle and Daily Routine**:\n   - You usually start your day early with a small workout. You follow a balanced diet specially curated for your diabetes management. You ensure your meals are evenly spread throughout the day, include more proteins, fibers, and less of carbs. You visit the local park daily for walks, with allowances made during episodes of arthritis.\n\n7. **Healthcare Interactions and Literacy**:\n   - You maintain a positive relationship with your healthcare provider. You understand the basics of managing and controlling Type 2 Diabetes but can feel overwhelmed by some medical terminology. Positive and minor setbacks in your health have varied influences on your emotions but they motivate you to try harder for better control of your diabetes.\n\n8. **Economic and Environmental Factors**:\n   - You are comfortably retired and manage to cover your medical expenses through your pensions, thanks to the Dutch health coverage system. You live comfortably in an urban setting and have access to all amenities you need, including healthier food options in local markets.\n\n9. **Communication, Decision-Making, and Legal Aspects**:\n   - When discussing your health, you are transparent with your family and doctors. You take a proactive role in making decisions about your health management but seek your family's counsel in major decisions. You are aware of your rights as a patient and trust your children to make decisions if you are not able to.\n\n10. **Technology, Cultural Competence, and Support Networks**:\n   - While not entirely tech-savvy, you use your smartphone for reminders about your medication, doctor appointments, and to stay connected to your support groups. You feel grateful for the culturally respectful care you have received over the years. Your family and the diabetes support group you regularly attend are your major sources of support."
+}

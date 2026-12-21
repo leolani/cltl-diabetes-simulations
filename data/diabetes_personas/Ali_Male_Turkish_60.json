@@ -1,0 +1,718 @@
+{
+  "profile": {
+    "name": "Ali",
+    "age": 60,
+    "gender": "Male",
+    "ethnicity": "Turkish",
+    "nationality": "Netherlands",
+    "place_of_birth": "Turkey",
+    "current_residence": "Rotterdam",
+    "disease": "Type 2 Diabetes"
+  },
+  "events": [
+    {
+      "date": "2015-02-09",
+      "exercise": [
+        [
+          "walked around my neighbourhood after breakfast for about 30 minutes",
+          "it was cold and windy so I wore my thick coat and cap",
+          "my knees were stiff at the start but loosened up after ten minutes"
+        ]
+      ],
+      "measurement": [
+        [
+          "weighed myself on the bathroom scale before breakfast",
+          "the scale showed 92.6 kg",
+          "I wrote the number in the notes on my phone"
+        ]
+      ],
+      "sleep": [
+        [
+          "went to bed around 23:00 after the news",
+          "slept fairly well and woke at 6:30 for the morning prayer"
+        ]
+      ],
+      "take_food": [
+        [
+          "Fatma made red lentil soup for dinner",
+          "I ate it with a green salad and one small slice of whole-grain bread",
+          "it filled me up without feeling heavy"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank three glasses of Turkish tea without sugar during the day",
+          "I still miss the sugar cube but I am getting used to it"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin 1000 mg with breakfast and again with dinner",
+          "I keep the strip next to the tea glasses so I don't forget"
+        ]
+      ],
+      "advise": [
+        [
+          "the pharmacist reminded me to always take my metformin with food",
+          "she said that way my stomach is less likely to get upset"
+        ]
+      ],
+      "social": [
+        [
+          "my daughter Ayşe called in the evening",
+          "she asked if I was ready for my blood test tomorrow",
+          "my grandson Yusuf shouted hello to me in the background"
+        ]
+      ],
+      "diet": [
+        [
+          "I am trying to keep bread to one slice per meal",
+          "Fatma now cooks with less oil and more vegetables for both of us"
+        ]
+      ],
+      "treatment": [
+        [
+          "collected my three-month supply of metformin at the pharmacy in the late morning",
+          "at the start of the year it comes out of my own-risk deductible",
+          "it stings a little but we fit it into the budget"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt a bit sluggish after lunch",
+          "otherwise I felt well enough to do my walk and work in the shed"
+        ]
+      ],
+      "social_condition": [
+        [
+          "it was a quiet day at home with Fatma",
+          "I felt close to the family through the phone call with Ayşe"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt a little nervous about tomorrow's blood test",
+          "I worry my numbers have gone up since November"
+        ]
+      ],
+      "symptom": [
+        [
+          "my mouth felt dry in the afternoon",
+          "I drank extra water and it eased"
+        ]
+      ],
+      "other": [
+        [
+          "worked in my small shed in the afternoon on a wooden toy truck for Yusuf",
+          "I sanded the wheels smooth so he cannot hurt his hands"
+        ],
+        [
+          "helped Fatma carry the shopping home from the supermarket around the corner"
+        ],
+        [
+          "watched the evening news on television before bed"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-10",
+      "exercise": [
+        [
+          "walked to the lab at the health centre early in the morning instead of taking the tram",
+          "it took about 20 minutes in the cold, dark morning",
+          "I walked back slowly afterwards"
+        ]
+      ],
+      "measurement": [
+        [
+          "gave a fasting blood sample at the lab post in the health centre at 8:00",
+          "they also took a urine sample for the kidney check",
+          "the results will go to the practice nurse for my appointment on Thursday"
+        ]
+      ],
+      "sleep": [
+        [
+          "woke up twice during the night to go to the toilet",
+          "had trouble falling asleep again because I kept thinking about the blood test"
+        ]
+      ],
+      "take_food": [
+        [
+          "ate breakfast only after the blood test, around 9:00",
+          "had a boiled egg, white cheese, tomato and a slice of whole-grain bread",
+          "I was very hungry by then"
+        ]
+      ],
+      "take_drink": [
+        [
+          "had only water before the blood test",
+          "then enjoyed a glass of tea without sugar with my late breakfast"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "waited with my morning metformin until after the blood test, as the practice told me",
+          "took it with my late breakfast and again with dinner as usual"
+        ]
+      ],
+      "advise": [
+        [
+          "the lab assistant told me to drink plenty of water after giving blood",
+          "she said the results would be at my GP practice within a day or two"
+        ]
+      ],
+      "social": [
+        [
+          "Ayşe brought Yusuf over in the afternoon",
+          "we built towers with the wooden blocks I made for him last year",
+          "he laughed every time a tower fell over"
+        ]
+      ],
+      "diet": [
+        [
+          "chose bulgur pilaf instead of white rice at dinner",
+          "Fatma added extra peppers and tomatoes to the pan"
+        ]
+      ],
+      "treatment": [
+        [
+          "today's tests are part of my three-monthly diabetes check-up at the GP practice",
+          "the practice nurse checks my HbA1c, kidneys and cholesterol each time"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt tired in the morning after the broken night",
+          "had more energy in the afternoon while playing with Yusuf"
+        ]
+      ],
+      "social_condition": [
+        [
+          "the house felt lively with my daughter and grandson visiting",
+          "I always feel more like myself when family is around"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt relieved once the blood test was done",
+          "but I still keep wondering what the numbers will show"
+        ]
+      ],
+      "symptom": [
+        [
+          "felt thirsty again in the evening",
+          "drank two glasses of water before bed"
+        ]
+      ],
+      "other": [
+        [
+          "read a newspaper in the waiting room at the lab"
+        ],
+        [
+          "fixed a loose leg on one of our kitchen chairs in the evening",
+          "glued it and clamped it to dry overnight"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-11",
+      "exercise": [
+        [
+          "walked my usual round of the neighbourhood after breakfast",
+          "it was drizzling so I kept it to about 25 minutes"
+        ]
+      ],
+      "measurement": [
+        [
+          "measured my waist with Fatma's sewing tape in the morning",
+          "it was 107 cm",
+          "the nurse said last time she would like to see it go down"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept about seven hours without waking up much",
+          "felt more rested than yesterday"
+        ]
+      ],
+      "take_food": [
+        [
+          "Fatma made white bean stew for lunch",
+          "I ate it with a spoon of yogurt and half a slice of whole-grain bread"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank a glass of ayran with lunch",
+          "it goes well with beans and keeps me full"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and with dinner",
+          "I almost forgot the evening one but Fatma reminded me"
+        ]
+      ],
+      "advise": [
+        [
+          "my friend Hasan, who also has diabetes, told me that walking after dinner helped him",
+          "he said even 15 minutes makes a difference"
+        ]
+      ],
+      "social": [
+        [
+          "spent the afternoon with old friends at the coffee house",
+          "we played backgammon and I won two games",
+          "they teased me for drinking my tea without sugar"
+        ]
+      ],
+      "diet": [
+        [
+          "turned down the sweet biscuits served with the tea at the coffee house",
+          "I had a few walnuts from my pocket instead"
+        ]
+      ],
+      "treatment": [
+        [
+          "called the GP practice in the morning to confirm my appointment with the diabetes nurse",
+          "the assistant said it is tomorrow at 10:00 and my lab results have arrived"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "my knees felt stiff in the damp weather",
+          "otherwise I felt reasonably fit today"
+        ]
+      ],
+      "social_condition": [
+        [
+          "enjoyed being among my friends again",
+          "I felt more like my old talkative self"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt more cheerful than earlier in the week",
+          "but thinking about tomorrow's results made me a little uneasy before bed"
+        ]
+      ],
+      "symptom": [
+        [
+          "had a mild headache when I woke up",
+          "it was gone after breakfast and a glass of tea"
+        ]
+      ],
+      "other": [
+        [
+          "worked on Yusuf's wooden truck in the shed in the evening",
+          "fitted the axles and painted the cab red"
+        ],
+        [
+          "prayed the evening prayer at home with Fatma"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-12",
+      "exercise": [
+        [
+          "went for a 15-minute walk after dinner, as Hasan suggested",
+          "Fatma came along with me",
+          "the cold air felt good after a heavy day"
+        ]
+      ],
+      "measurement": [
+        [
+          "the diabetes nurse told me my HbA1c is 58 mmol/mol",
+          "it was 55 mmol/mol in November",
+          "she would like it to be below 53"
+        ]
+      ],
+      "sleep": [
+        [
+          "lay awake for a long time thinking about the results",
+          "only fell asleep after midnight"
+        ]
+      ],
+      "take_food": [
+        [
+          "Fatma made grilled chicken with a big shepherd's salad for dinner",
+          "I took only a small portion of bulgur on the side"
+        ]
+      ],
+      "take_drink": [
+        [
+          "made a point of drinking more water today",
+          "I had about six glasses spread over the day"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and dinner as usual",
+          "the nurse said the dose stays the same for now"
+        ]
+      ],
+      "advise": [
+        [
+          "the diabetes nurse explained in Turkish that I should walk at least 30 minutes every day",
+          "she said to eat smaller portions of bread and rice and save sweets for special days",
+          "she will discuss with the GP whether my treatment needs to change if there is no improvement in three months"
+        ]
+      ],
+      "social": [
+        [
+          "my son Mehmet called after work to ask about the results",
+          "he offered to walk with me on Friday evenings"
+        ]
+      ],
+      "diet": [
+        [
+          "decided with Fatma to use only whole-grain bread at home from now on",
+          "and to keep baklava and other sweets for special occasions"
+        ]
+      ],
+      "treatment": [
+        [
+          "the nurse referred me to a dietitian",
+          "she said the basic insurance covers a few hours of dietary advice",
+          "the dietitian's office will call me to make an appointment"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt physically fine but drained by the afternoon",
+          "I think the worrying tired me more than anything"
+        ]
+      ],
+      "social_condition": [
+        [
+          "Fatma came with me to the appointment and held my hand in the waiting room",
+          "I felt supported by her and the children"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt disappointed and a bit scared when I heard the number had gone up",
+          "but I trust the nurse and the doctor, and I am determined to do better"
+        ]
+      ],
+      "symptom": [
+        [
+          "had a tension headache in the afternoon after the appointment",
+          "it went away after a rest on the sofa"
+        ]
+      ],
+      "other": [
+        [
+          "finished painting Yusuf's wooden truck in the shed in the afternoon",
+          "it needs to dry before the varnish goes on"
+        ],
+        [
+          "looked through old photos of my mother in Turkey in the evening",
+          "she also had diabetes and struggled with it in her last years",
+          "I don't want my grandchildren to see me go the same way"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-13",
+      "exercise": [
+        [
+          "walked with Mehmet for about 35 minutes in the early evening",
+          "we went at a brisker pace than I usually manage alone",
+          "I was a little out of breath but felt good afterwards"
+        ]
+      ],
+      "measurement": [
+        [
+          "weighed my cooked bulgur on the kitchen scale at lunch",
+          "I kept the portion to 150 g as the nurse suggested",
+          "it looked small on the plate but was enough"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept much better, about seven hours",
+          "woke up rested before the morning prayer"
+        ]
+      ],
+      "take_food": [
+        [
+          "had courgettes stuffed with minced meat with my bulgur for lunch",
+          "Fatma used less oil than she normally would"
+        ]
+      ],
+      "take_drink": [
+        [
+          "had a small Turkish coffee without sugar after lunch",
+          "I drank a glass of water with it"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and with dinner",
+          "no stomach complaints today"
+        ]
+      ],
+      "advise": [
+        [
+          "Mehmet said I should buy proper walking shoes",
+          "he offered to come with me to the shoe shop next week"
+        ]
+      ],
+      "social": [
+        [
+          "my younger brother Mustafa called from Kayseri in the evening",
+          "we talked about our mother and how diabetes runs in our family",
+          "he promised to get his own blood sugar checked"
+        ]
+      ],
+      "diet": [
+        [
+          "I kept to the smaller portions all day",
+          "I did not take a second helping at dinner even though I wanted to"
+        ]
+      ],
+      "treatment": [
+        [
+          "the dietitian's office called in the morning",
+          "my first appointment is on Tuesday 24 February at 14:00",
+          "I wrote it in the notes on my phone right away"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "had more energy than earlier in the week",
+          "my legs felt strong on the walk with Mehmet"
+        ]
+      ],
+      "social_condition": [
+        [
+          "felt close to my sons and my brother today",
+          "it helps to know the whole family is behind me"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt more hopeful now that I have a plan",
+          "yesterday's disappointment has turned into motivation"
+        ]
+      ],
+      "symptom": [
+        [
+          "noticed I was not thirsty all day",
+          "my mouth was much less dry than earlier this week"
+        ]
+      ],
+      "other": [
+        [
+          "went to the mosque for Friday prayer at midday",
+          "the sermon was about patience in difficult times"
+        ],
+        [
+          "put a coat of varnish on Yusuf's wooden truck in the afternoon",
+          "it should be dry by tomorrow morning"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-14",
+      "exercise": [
+        [
+          "took Yusuf to the small playground at the end of our street in the late morning",
+          "I pushed him on the swing and chased him around for about half an hour"
+        ]
+      ],
+      "measurement": [
+        [
+          "weighed myself on the bathroom scale before breakfast",
+          "it showed 92.1 kg, half a kilo less than Monday"
+        ]
+      ],
+      "sleep": [
+        [
+          "slept well and stayed in bed until 7:30",
+          "it was nice not to have to get up early"
+        ]
+      ],
+      "take_food": [
+        [
+          "cooked dinner myself for Fatma since the children said it was Valentine's Day",
+          "made grilled sea bass with a rocket and onion salad",
+          "cooking for her relaxed me and she was very pleased"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank water with a slice of lemon at dinner",
+          "Yusuf wanted the same so we clinked glasses"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and dinner",
+          "I took the morning one a little late because breakfast was late"
+        ]
+      ],
+      "advise": [
+        [
+          "Fatma told me to wear my gloves and scarf at the playground",
+          "she said the cold makes my knees worse"
+        ]
+      ],
+      "social": [
+        [
+          "Ayşe dropped Yusuf off in the morning to stay with us for the day",
+          "I gave him the wooden truck I made",
+          "he pushed it around the living room all afternoon"
+        ]
+      ],
+      "diet": [
+        [
+          "skipped the chocolates the children brought for Fatma",
+          "had a few almonds in the evening instead"
+        ]
+      ],
+      "treatment": [
+        [
+          "started a food diary in the notes on my phone to take to the dietitian",
+          "Ayşe showed me how to make a new note for each day when she picked up Yusuf"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt tired by the evening after running after Yusuf",
+          "but I could keep up with him better than a few months ago"
+        ]
+      ],
+      "social_condition": [
+        [
+          "the house was full of laughter all day",
+          "I felt like the lively grandfather I want to be"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt happy and proud watching Yusuf play with the truck",
+          "days like this remind me why I need to take my health seriously"
+        ]
+      ],
+      "symptom": [
+        [
+          "my knees ached a little after crouching down to play with Yusuf",
+          "it eased after I sat down with a cup of tea"
+        ]
+      ],
+      "other": [
+        [
+          "bought a bunch of tulips for Fatma at the Saturday market early in the morning",
+          "she laughed and said we are too old for this, but put them on the table"
+        ],
+        [
+          "watched a Turkish league football match on TV in the evening"
+        ]
+      ]
+    },
+    {
+      "date": "2015-02-15",
+      "exercise": [
+        [
+          "went for a walk with my son Can after breakfast",
+          "we walked for about 40 minutes through the neighbourhood",
+          "it was cold but dry, and walking helped me feel less heavy"
+        ]
+      ],
+      "measurement": [
+        [
+          "Can checked the step counter on his phone after our walk",
+          "it showed about 4,500 steps",
+          "he said he would help me keep track of it on Sundays"
+        ]
+      ],
+      "sleep": [
+        [
+          "woke up early at 6:00, excited about the family breakfast",
+          "I had slept well, about seven hours"
+        ]
+      ],
+      "take_food": [
+        [
+          "cooked menemen myself for the big Sunday family breakfast",
+          "the table had cheese, olives, simit and Fatma's börek",
+          "I ate a whole simit and two pieces of börek, more than I planned"
+        ]
+      ],
+      "take_drink": [
+        [
+          "drank many glasses of tea without sugar during breakfast",
+          "the tea pot was refilled three times with everyone at the table"
+        ]
+      ],
+      "take_medicine": [
+        [
+          "took my metformin with breakfast and with dinner",
+          "my daughter Elif asked if I had taken it before I could even mention it"
+        ]
+      ],
+      "advise": [
+        [
+          "Elif gently reminded me to go easy on the börek",
+          "she said one good breakfast won't ruin everything if I get back on track tonight"
+        ]
+      ],
+      "social": [
+        [
+          "all four of my children came for Sunday breakfast with Yusuf",
+          "we talked loudly, laughed a lot and stayed at the table until noon"
+        ]
+      ],
+      "diet": [
+        [
+          "after the heavy breakfast I kept dinner light with only a bowl of soup",
+          "I didn't have any snacks in the afternoon"
+        ]
+      ],
+      "treatment": [
+        [
+          "wrote today's breakfast honestly into my food diary for the dietitian",
+          "I think it's better she sees the real picture"
+        ]
+      ],
+      "physical_condition": [
+        [
+          "felt heavy and sleepy after breakfast",
+          "the walk with Can helped me feel better"
+        ]
+      ],
+      "social_condition": [
+        [
+          "felt like my old social self with the whole family around the table",
+          "the house was noisy and warm, just how I like it"
+        ]
+      ],
+      "mental_condition": [
+        [
+          "felt a little guilty about eating too much at breakfast",
+          "but overall I ended the week more confident than I started it"
+        ]
+      ],
+      "symptom": [
+        [
+          "felt thirsty in the afternoon after the big breakfast",
+          "drank several glasses of water before dinner"
+        ]
+      ],
+      "other": [
+        [
+          "sharpened my chisels in the shed in the late afternoon",
+          "I want to start a small bookshelf for Ayşe's living room next week"
+        ],
+        [
+          "sat with Fatma in the evening and listed questions for the dietitian",
+          "I want to ask how to keep enjoying Turkish dishes with less bread and rice"
+        ]
+      ]
+    }
+  ],
+  "content": "1. **Personal and Demographic Background**:\n   - Your name is Ali, a 60-year-old male of Turkish ethnicity. You moved from Turkey to Amsterdam years ago in search of a better future and currently reside in Rotterdam, Netherlands. You come from a large family with six siblings and have four children of your own and a grandchild who you dote on. Your mother also had Type 2 Diabetes, indicating a family history of the disease.\n\n2. **Physical Characteristics and Health**:\n   - You are 5'10\" tall with gray hair and olive skin. You carry a little extra weight, a result of years of indulging in delicious Turkish cuisine and less physical activity. You have a noticeable birthmark on your left cheek and suffer from Type 2 Diabetes, which you are struggling to manage. You often dress in comfortable clothing and are cautious about your diet due to your medical condition.\n\n3. **Psychological and Emotional Profile**:\n   - You are a gregarious and lively individual who prefers social gatherings. However, your recent struggle with managing diabetes has introduced fear and anxiety, making you more reserved than before. You aspire to manage your condition better so that you can actively play with your grandchild. You value your family and health the most and are determined to make meaningful changes in your lifestyle to manage your diabetes. Your main coping mechanism for stress is cooking and spending time with your loved ones, which you find calming and relaxing.\n\n4. **Professional and Educational Background**:\n   - Having completed your high school education, you spent most of your working life in a furniture production facility. Although now retired, your previous occupation has given you deftness in your hands. You enjoy woodworking as a hobby and speak both Dutch and Turkish fluently.\n\n5. **Social and Cultural Dynamics**:\n   - You are very close to your family and have an extensive network of friends. You are passionate about Turkish customs and traditions and have tried to imbibe them in your children and grandchild. Being diagnosed with diabetes did not change your cultural practices, although your food habits have had to alter significantly. Your wife and children are your main support system and encourage you to follow a healthier lifestyle.\n\n6. **Lifestyle and Daily Routine**:\n   - Your day starts early with a light breakfast, often followed by a round of walking or light exercise. Your wife often prepares your meals, ensuring they are low in glycemic index. Your afternoons are spent with your grandchild or tinkering with your homemade wooden crafts. Even though diabetes has restricted some of your food choices, you are learning to adapt.\n\n7. **Healthcare Interactions and Literacy**:\n   - You visit your doctor regularly and have a cordial relationship with him. Your doctor\u2019s advice is the final word for you when it comes to managing your diabetes. You can understand basic medical terminology and follow your treatment plan sincerely. Your interactions with the healthcare system have inculcated a sense of discipline in you towards managing your health.\n\n8. **Economic and Environmental Factors**:\n   - While you are retired, your years at the factory have provided you with a modest retirement fund. Your diabetes medication costs are a strain but manage to fit within your budget. You live in a small house in an urban part of Rotterdam. The neighborhood doesn\u2019t have many recreational spaces, but you make do with walking around your locality for exercise.\n\n9. **Communication, Decision-Making, and Legal Aspects**:\n   - You prefer face-to-face conversations and are usually candid when discussing your health. Your decision-making process, especially related to health, is rather cautious and primarily guided by your healthcare provider. You are aware of your basic patient rights but have not delved deeper into healthcare laws or directives.\n\n10. **Technology, Cultural Competence, and Support Networks**:\n   - You aren't tech-savvy but use your mobile phone to maintain contact with your family and for taking notes about doctor appointments. Your healthcare provider can communicate with you in both Dutch and Turkish, which makes your healthcare interactions smooth. You also have a robust support network in your family and friends who aid your journey in managing diabetes."
+}
