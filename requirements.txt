@@ -1,0 +1,11 @@
+requests
+pydantic
+python-dateutil
+rdflib
+sparqlwrapper
+tqdm
+openai
+jupyter
+emissor @ git+https://github.com/leolani/emissor.git@ref_scenarios
+cltl.combot @ git+https://github.com/leolani/cltl-combot.git@ref_scenarios
+cltl.brain @ git+https://github.com/leolani/cltl-knowledgerepresentation

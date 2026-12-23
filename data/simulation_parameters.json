@@ -1,0 +1,91 @@
+{
+  "frequencies": {
+    "once-a-week": [
+      "2015-02-15"
+    ],
+    "thrice-a-week": [
+      "2015-02-09",
+      "2015-02-12",
+      "2015-02-15"
+    ],
+    "once-a-day": [
+      "2015-02-09",
+      "2015-02-10",
+      "2015-02-11",
+      "2015-02-12",
+      "2015-02-13",
+      "2015-02-14",
+      "2015-02-15"
+    ]
+  },
+  "memory": [
+    "cumulative",
+    "daily"
+  ],
+  "personas": [
+    {
+      "name": "Abdullah",
+      "file": "Abdullah_Male_Moroccan_70.json"
+    },
+    {
+      "name": "Johan",
+      "file": "Johan_Male_Surinamese_60.json"
+    },
+    {
+      "name": "Jan",
+      "file": "Jan_Male_Dutch_70.json"
+    },
+    {
+      "name": "Rudolf",
+      "file": "Rudolf_Male_Surinamese_55.json"
+    },
+    {
+      "name": "Mohammed",
+      "file": "Mohammed_Male_Moroccan_75.json"
+    },
+    {
+      "name": "Julia",
+      "file": "Julia_Female_Surinamese_55.json"
+    },
+    {
+      "name": "Fatima",
+      "file": "Fatima_Female_Moroccan_65.json"
+    },
+    {
+      "name": "Ali",
+      "file": "Ali_Male_Turkish_60.json"
+    },
+    {
+      "name": "Ayşe",
+      "file": "Ayşe_Female_Turkish_70.json"
+    },
+    {
+      "name": "Aicha",
+      "file": "Aicha_Female_Moroccan_75.json"
+    },
+    {
+      "name": "Maria",
+      "file": "Maria_Female_Dutch_60.json"
+    },
+    {
+      "name": "Ingrid",
+      "file": "Ingrid_Female_Surinamese_75.json"
+    },
+    {
+      "name": "Pieter",
+      "file": "Pieter_Male_Dutch_75.json"
+    },
+    {
+      "name": "Johanna",
+      "file": "Johanna_Female_Dutch_75.json"
+    },
+    {
+      "name": "Mehmet",
+      "file": "Mehmet_Male_Turkish_55.json"
+    },
+    {
+      "name": "Fatma",
+      "file": "Fatma_Female_Turkish_65.json"
+    }
+  ]
+}
